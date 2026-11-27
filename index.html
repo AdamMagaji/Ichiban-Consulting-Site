@@ -19,6 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/fontawesome.min.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/brands.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/solid.min.css">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -154,7 +155,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 footer .social{display:flex;gap:18px}
 footer .social a{color:#e4dadd;text-decoration:none;font-size:1.25rem;line-height:1}
 footer .social a:hover{color:#fff}
-.contact dd .fa-brands{width:1.1em;margin-right:8px}
+.contact dd i{width:1.1em;margin-right:8px;text-align:center}
+.contact dl div{grid-template-columns:1fr}
+.contact dt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 
 /* contact form */
@@ -401,11 +404,11 @@ footer .social a:hover{color:#fff}
       <h2>Tell us what&rsquo;s keeping you up at night</h2>
       <p class="lede">Send a message to book a scoping call, request the sample health check report, or talk through a project. We reply within one business day.</p>
       <dl style="margin-top:12px">
-        <div><dt>Email</dt><dd><a href="mailto:info@ichibanconsulting.com">info@ichibanconsulting.com</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:info@ichibanconsulting.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>info@ichibanconsulting.com</a></dd></div>
         <div><dt>WhatsApp</dt><dd><a href="https://wa.me/2349072922425" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>+234 907 292 2425</a></dd></div>
         <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/ichibanconsulting/" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i>@ichibanconsulting</a></dd></div>
         <div><dt>X</dt><dd><a href="https://x.com/ichiban_consult" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i>@ichiban_consult</a></dd></div>
-        <div><dt>RC</dt><dd>9488369</dd></div>
+        <div><dt>Company registration</dt><dd><i class="fa-solid fa-building-columns" aria-hidden="true"></i>RC 9488369</dd></div>
       </dl>
     </div>
     <form id="contact-form" class="form" novalidate>
