@@ -445,6 +445,7 @@ footer a{color:#e4dadd}
             <label>Your name<input name="name" type="text" autocomplete="name" required></label>
             <label>Work email<input name="email" type="email" autocomplete="email" required></label>
           </div>
+          <label><span>Company <span style="text-transform:none;letter-spacing:0;font-weight:500">(optional)</span></span><input name="company" type="text" autocomplete="organization"></label>
           <input type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
           <div><button type="submit" class="btn">Download the sample report</button></div>
           <p class="dl-status" role="status" aria-live="polite"></p>
@@ -460,6 +461,7 @@ footer a{color:#e4dadd}
             <label>Your name<input name="name" type="text" autocomplete="name" required></label>
             <label>Work email<input name="email" type="email" autocomplete="email" required></label>
           </div>
+          <label><span>Company <span style="text-transform:none;letter-spacing:0;font-weight:500">(optional)</span></span><input name="company" type="text" autocomplete="organization"></label>
           <input type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
           <div><button type="submit" class="btn">Download the checklist</button></div>
           <p class="dl-status" role="status" aria-live="polite"></p>
@@ -604,7 +606,7 @@ footer a{color:#e4dadd}
       btn.disabled=true; say('','Preparing your download…');
       fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
         body:JSON.stringify({access_key:KEY,subject:'Website download: '+res.name,from_name:'Ichiban Consulting website',
-          name:f.name.value.trim(),email:f.email.value.trim(),replyto:f.email.value.trim(),download:res.name})})
+          name:f.name.value.trim(),email:f.email.value.trim(),replyto:f.email.value.trim(),company:f.company.value.trim(),download:res.name})})
       .catch(function(){})
       .then(function(){
         say('ok','Thank you. Your download should open now. If it doesn\'t: '+link+'.');
