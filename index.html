@@ -497,7 +497,7 @@ footer a{color:#e4dadd}
     <div style="display:grid;gap:16px;align-content:start">
       <p class="eyebrow">Contact</p>
       <h2>Tell us what&rsquo;s keeping you up at night</h2>
-      <p class="lede">Send a message, or <a href="https://calendar.google.com/appointments/schedules/AcZssZ00iM_KBX7V7hqMZwI9pLVjc8c_EHfRGx-OCEGYrWK8mQz75bTTYxCUcFgzrUYw2rLfT1lQIGaz" target="_blank" rel="noopener" style="color:#fff">book a free 30-minute call</a> straight into our calendar. We reply within one business day.</p>
+      <p class="lede">Send a message, or <a href="https://calendar.google.com/appointments/schedules/AcZssZ00iM_KBX7V7hqMZwI9pLVjc8c_EHfRGx-OCEGYrWK8mQz75bTTYxCUcFgzrUYw2rLfT1lQIGaz" target="_blank" rel="noopener" style="color:#fff">book a free 30-minute call</a> straight into our calendar. We do our best to reply within one business day.</p>
       <dl style="margin-top:12px">
         <div><dt>Email</dt><dd><a href="mailto:info@ichibanconsulting.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i>info@ichibanconsulting.com</a></dd></div>
         <div><dt>Phone (US)</dt><dd><a href="tel:+17134297242"><i class="fa-solid fa-phone" aria-hidden="true"></i>+1 (713) 429-7242</a></dd></div>
@@ -577,7 +577,7 @@ footer a{color:#e4dadd}
         service:f.service.value,message:f.message.value.trim()})})
     .then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});})
     .then(function(x){
-      if(x.ok && x.d && x.d.success===true){form.reset();say('ok','Thank you. Your message has been sent and we will reply within one business day.');}
+      if(x.ok && x.d && x.d.success===true){form.reset();say('ok','Thank you. Your message has been sent and we will do our best to reply within one business day.');}
       else{throw new Error('rejected');}
     })
     .catch(function(){say('err','Your message could not be sent. Please email <a href="mailto:info@ichibanconsulting.com">info@ichibanconsulting.com</a> instead.');})
