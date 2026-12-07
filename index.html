@@ -63,6 +63,10 @@ header.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);bac
 nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
 nav a{font-family:var(--display);font-weight:600;font-size:.82rem;color:var(--ink);text-decoration:none}
 nav a:hover{color:var(--maroon)}
+.nav-links{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.menu-toggle{display:none;font-family:var(--display);font-weight:700;font-size:.82rem;letter-spacing:.02em;background:transparent;color:var(--ink);border:2px solid var(--ink);padding:8px 14px;cursor:pointer}
+.menu-toggle::after{content:" \2630";}
+.menu-toggle[aria-expanded="true"]::after{content:" \2715";}
 .btn{display:inline-block;font-family:var(--display);font-weight:700;font-size:.86rem;letter-spacing:.02em;text-decoration:none;padding:13px 22px;border:2px solid var(--maroon);background:var(--maroon);color:#fff;transition:background .15s,color .15s}
 .btn:hover{background:var(--maroon-deep);border-color:var(--maroon-deep)}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
@@ -137,6 +141,7 @@ table.eco td{color:var(--muted)}
 .person h3{font-size:1.35rem;font-weight:800}
 .person p,.person li{color:var(--muted);font-size:1rem}
 .person ul{margin:4px 0 0;padding-left:18px;display:grid;gap:3px}
+.advisors-head{font-family:var(--display);font-weight:700;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:56px 0 20px}
 
 /* contact */
 .contact{background:var(--ink);color:#fff}
@@ -211,8 +216,12 @@ footer a{color:#e4dadd}
   .bands{opacity:.12;width:70vw}
   .svc,.svc:nth-child(n+2),.svc.lead{grid-column:span 6;padding-right:0}
   section{padding:56px 0}
-  nav{gap:14px}
-  nav a:not(.btn){display:none}
+  nav{gap:10px;position:relative}
+  .menu-toggle{display:inline-block}
+  .nav-links{display:none;position:absolute;top:calc(100% + 11px);right:0;min-width:220px;flex-direction:column;align-items:stretch;gap:0;background:#fff;border:1px solid var(--line);box-shadow:0 12px 28px rgba(20,17,20,.12);padding:6px 0;z-index:20}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:13px 20px;font-size:.95rem;border-bottom:1px solid var(--line)}
+  .nav-links a:last-child{border-bottom:0}
 }
 @media (max-width:640px){
   .facts{grid-template-columns:1fr;gap:16px}
@@ -235,13 +244,16 @@ footer a{color:#e4dadd}
       <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjYwIDM4IDI3MiAyOTYiPjxkZWZzPgogIDxsaW5lYXJHcmFkaWVudCBpZD0iYmFuZCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSI2NSIgeTE9IjAiIHgyPSIzMjciIHkyPSIwIj4KICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzE2MTIxNCIvPgogICAgPHN0b3Agb2Zmc2V0PSIwLjU1IiBzdG9wLWNvbG9yPSIjMTYxMjE0Ii8+CiAgICA8c3RvcCBvZmZzZXQ9IjAuNzQiIHN0b3AtY29sb3I9IiM3YTFmMzYiLz4KICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzdhMWYzNiIvPgogIDwvbGluZWFyR3JhZGllbnQ+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJoZWFkIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjI1MCIgeTE9IjkwIiB4Mj0iMzIwIiB5Mj0iMTUwIj4KICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzdhMWYzNiIvPgogICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNTYxMDFmIi8+CiAgPC9saW5lYXJHcmFkaWVudD4KICA8bGluZWFyR3JhZGllbnQgaWQ9Im9uZSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIxNTAiIHkxPSI0MyIgeDI9IjIyNSIgeTI9IjE4NiI+CiAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyZTI2MjkiLz4KICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE2MTIxNCIvPgogIDwvbGluZWFyR3JhZGllbnQ+CjwvZGVmcz4KICA8ZyBzdHJva2U9IiM3YTFmMzYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIj4KICAgIDxsaW5lIHgxPSIxNTAiIHkxPSIyNTciIHgyPSIyNzgiIHkyPSIyNjIiLz4KICAgIDxsaW5lIHgxPSIxNTAiIHkxPSIyNTciIHgyPSIxOTYiIHkyPSIzMjgiLz4KICAgIDxsaW5lIHgxPSIyNzgiIHkxPSIyNjIiIHgyPSIxOTYiIHkyPSIzMjgiLz4KICAgIDxsaW5lIHgxPSIxNTAiIHkxPSIyNTciIHgyPSIxNDYiIHkyPSIyMDYiLz4KICAgIDxsaW5lIHgxPSIxNTAiIHkxPSIyNTciIHgyPSI4NCIgeTI9IjI2NiIvPgogICAgPGxpbmUgeDE9IjI3OCIgeTE9IjI2MiIgeDI9IjI4MyIgeTI9IjE1MCIvPgogICAgPGxpbmUgeDE9IjE5NiIgeTE9IjMyOCIgeDI9IjI3OSIgeTI9IjE1MCIvPgogICAgPGxpbmUgeDE9IjIxMCIgeTE9IjIyMyIgeDI9IjI3OCIgeTI9IjI2MiIvPgogIDwvZz4KICA8ZyBmaWxsPSIjN2ExZjM2Ij4KICAgIDxjaXJjbGUgY3g9IjE1MCIgY3k9IjI1NyIgcj0iOS41Ii8+CiAgICA8Y2lyY2xlIGN4PSIyNzgiIGN5PSIyNjIiIHI9IjkiLz4KICAgIDxjaXJjbGUgY3g9IjE5NiIgY3k9IjMyOCIgcj0iOS41Ii8+CiAgPC9nPgogIDxwYXRoIGZpbGw9InVybCgjb25lKSIgZD0iTTE1MCwxMDAgTDE1MCw3NSBDMTcxLDc1IDE4Niw2NCAxOTUsNDMgTDIyNSw0MyBMMjI1LDE1MCBMMTg3LDE4NiBMMTgzLDE4MiBMMTgzLDEwMCBaIi8+CiAgPHBhdGggZmlsbD0idXJsKCNiYW5kKSIgZD0iTTY1LDI0MSBMMTQ4LDE1NiBMMTg5LDE5NyBMMjY0LDEyMiBMMjg4LDE0MyBMMTg5LDI0NSBMMTQ3LDIwNSBMNjUsMjg5IFoiLz4KICA8cGF0aCBmaWxsPSJ1cmwoI2hlYWQpIiBkPSJNMjQzLDk4IEwzMjcsNzYgTDMxMCwxNjMgTDI4OCwxNDMgTDI2NCwxMjIgWiIvPgo8L3N2Zz4K" alt="Ichiban Consulting logo" width="46" height="50">
       <div><b>ICHIBAN CONSULTING LTD</b><span>Data &middot; Security &middot; Support</span></div>
     </a>
-    <nav aria-label="Main">
-      <a href="#services">Services</a>
-      <a href="#health-check">Health check</a>
-      <a href="#platforms">Platforms</a>
-      <a href="#about">About</a>
-      <a href="#faq">FAQ</a>
-      <a class="btn" href="#contact">Contact us</a>
+    <nav aria-label="Main" id="main-nav">
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-nav-links">Menu</button>
+      <div class="nav-links" id="main-nav-links">
+        <a href="#services">Services</a>
+        <a href="#health-check">Health Check</a>
+        <a href="#platforms">Platforms</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <a class="btn" href="#contact">Contact Us</a>
     </nav>
   </div>
 </header>
@@ -423,6 +435,19 @@ footer a{color:#e4dadd}
           <li>AWS Certified AI Practitioner</li>
           <li>Microsoft Certified: Azure AI Fundamentals</li>
         </ul>
+      </article>
+    </div>
+    <h3 class="advisors-head">Our advisors</h3>
+    <div class="team">
+      <article class="person">
+        <p class="role">Senior Advisor, Business Strategy</p>
+        <h3>Muzzammil Abdullah</h3>
+        <p>Strategy and business advisor with experience in management consulting, finance and internal audit across banking and Islamic finance, agriculture, manufacturing and energy. He helps Ichiban shape its proposals and pricing, and opens doors with new clients.</p>
+      </article>
+      <article class="person">
+        <p class="role">Senior Technical Advisor</p>
+        <h3>Gregory Kavalec</h3>
+        <p>Software engineer and systems architect with four decades in IT, including 25 years as senior system architect for state tax systems and EDI data processing for state governments and energy companies. He specializes in SQL Server, healthcare integration (HL7, Rhapsody, EDI), Azure and Microsoft Fabric, and supports Ichiban on complex database and integration work.</p>
       </article>
     </div>
   </div>
@@ -615,6 +640,17 @@ footer a{color:#e4dadd}
       });
     });
   });
+})();
+</script>
+<script>
+(function(){
+  var btn=document.querySelector('.menu-toggle'), links=document.getElementById('main-nav-links');
+  if(!btn||!links) return;
+  function set(open){links.classList.toggle('open',open);btn.setAttribute('aria-expanded',open?'true':'false');}
+  btn.addEventListener('click',function(e){e.stopPropagation();set(!links.classList.contains('open'));});
+  links.addEventListener('click',function(e){if(e.target.tagName==='A') set(false);});
+  document.addEventListener('click',function(e){if(!links.contains(e.target)&&e.target!==btn) set(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape') set(false);});
 })();
 </script>
 </body>
