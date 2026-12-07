@@ -64,7 +64,7 @@ nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
 nav a{font-family:var(--display);font-weight:600;font-size:.82rem;color:var(--ink);text-decoration:none}
 nav a:hover{color:var(--maroon)}
 .nav-links{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
-.menu-toggle{display:none;font-family:var(--display);font-weight:700;font-size:.82rem;letter-spacing:.02em;background:transparent;color:var(--ink);border:2px solid var(--ink);padding:8px 14px;cursor:pointer}
+.menu-toggle{display:none;font-family:var(--display);font-weight:700;font-size:.86rem;line-height:inherit;letter-spacing:.02em;background:transparent;color:var(--ink);border:2px solid var(--ink);padding:9px 16px;cursor:pointer}
 .menu-toggle::after{content:" \2630";}
 .menu-toggle[aria-expanded="true"]::after{content:" \2715";}
 .btn{display:inline-block;font-family:var(--display);font-weight:700;font-size:.86rem;letter-spacing:.02em;text-decoration:none;padding:13px 22px;border:2px solid var(--maroon);background:var(--maroon);color:#fff;transition:background .15s,color .15s}
@@ -648,7 +648,19 @@ footer a{color:#e4dadd}
   var hdr=document.querySelector('header.top');
   function pad(){ if(hdr) document.documentElement.style.scrollPaddingTop=Math.floor(hdr.getBoundingClientRect().height)+'px'; }
   pad(); window.addEventListener('resize',pad);
-  window.addEventListener('load',function(){ pad(); if(location.hash){ var t=document.getElementById(location.hash.slice(1)); if(t) t.scrollIntoView(); } });
+  function go(id,smooth){
+    var t=document.getElementById(id); if(!t) return false;
+    var h=hdr?Math.floor(hdr.getBoundingClientRect().height):0;
+    var y=t.getBoundingClientRect().top+window.pageYOffset-h;
+    window.scrollTo({top:Math.max(0,Math.ceil(y)),behavior:smooth?'smooth':'auto'});
+    return true;
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="#"]'); if(!a) return;
+    var id=a.getAttribute('href').slice(1); if(!id) return;
+    if(go(id,true)){ e.preventDefault(); history.pushState(null,'','#'+id); }
+  });
+  window.addEventListener('load',function(){ pad(); if(location.hash) go(location.hash.slice(1),false); });
   if(!btn||!links) return;
   function set(open){links.classList.toggle('open',open);btn.setAttribute('aria-expanded',open?'true':'false');}
   btn.addEventListener('click',function(e){e.stopPropagation();set(!links.classList.contains('open'));});
