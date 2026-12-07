@@ -39,7 +39,7 @@
   --wrap:1120px;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
@@ -645,6 +645,9 @@ footer a{color:#e4dadd}
 <script>
 (function(){
   var btn=document.querySelector('.menu-toggle'), links=document.getElementById('main-nav-links');
+  var hdr=document.querySelector('header.top');
+  function pad(){ if(hdr) document.documentElement.style.scrollPaddingTop=(hdr.offsetHeight+12)+'px'; }
+  pad(); window.addEventListener('resize',pad);
   if(!btn||!links) return;
   function set(open){links.classList.toggle('open',open);btn.setAttribute('aria-expanded',open?'true':'false');}
   btn.addEventListener('click',function(e){e.stopPropagation();set(!links.classList.contains('open'));});
