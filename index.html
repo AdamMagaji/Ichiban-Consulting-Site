@@ -197,6 +197,8 @@ footer a{color:#e4dadd}
 .dl-form input{font:inherit;font-family:var(--body);font-size:1rem;letter-spacing:0;text-transform:none;color:var(--ink);background:#fff;border:1px solid var(--line);padding:11px 12px;width:100%;border-radius:0}
 .dl-form input:focus-visible{outline:2px solid var(--maroon);outline-offset:1px;border-color:var(--maroon)}
 .dl-form .bad{border-color:var(--crit)}
+.dl-form label.consent{display:flex;align-items:flex-start;gap:10px;font-family:var(--body);font-weight:400;font-size:.9rem;letter-spacing:0;text-transform:none;color:var(--ink);line-height:1.45;cursor:pointer}
+.dl-form label.consent input{width:18px;height:18px;flex:0 0 18px;margin:2px 0 0;padding:0;accent-color:var(--maroon)}
 .dl-form .dl-status{font-size:.9rem;color:var(--muted);margin:0}
 .dl-form .dl-status.err{color:var(--crit)}
 .dl-form .dl-status.ok{color:var(--ink)}
@@ -471,10 +473,11 @@ footer a{color:#e4dadd}
             <label>Work email<input name="email" type="email" autocomplete="email" required></label>
           </div>
           <label><span>Company <span style="text-transform:none;letter-spacing:0;font-weight:500">(optional)</span></span><input name="company" type="text" autocomplete="organization"></label>
+          <label class="consent"><input name="marketing" type="checkbox" value="yes"><span>Yes, please email me occasional practical tips and news about Ichiban's services. I can unsubscribe at any time.</span></label>
           <input type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
           <div><button type="submit" class="btn">Download the sample report</button></div>
           <p class="dl-status" role="status" aria-live="polite"></p>
-          <p class="small">We'll email you occasionally with practical database tips. Unsubscribe any time. See our <a href="/privacy/">privacy policy</a>.</p>
+          <p class="small">Downloading doesn't depend on ticking the box. See our <a href="/privacy/">privacy policy</a>.</p>
         </form>
       </article>
       <article class="card">
@@ -487,10 +490,11 @@ footer a{color:#e4dadd}
             <label>Work email<input name="email" type="email" autocomplete="email" required></label>
           </div>
           <label><span>Company <span style="text-transform:none;letter-spacing:0;font-weight:500">(optional)</span></span><input name="company" type="text" autocomplete="organization"></label>
+          <label class="consent"><input name="marketing" type="checkbox" value="yes"><span>Yes, please email me occasional practical tips and news about Ichiban's services. I can unsubscribe at any time.</span></label>
           <input type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
           <div><button type="submit" class="btn">Download the checklist</button></div>
           <p class="dl-status" role="status" aria-live="polite"></p>
-          <p class="small">We'll email you occasionally with practical database tips. Unsubscribe any time. See our <a href="/privacy/">privacy policy</a>.</p>
+          <p class="small">Downloading doesn't depend on ticking the box. See our <a href="/privacy/">privacy policy</a>.</p>
         </form>
       </article>
     </div>
@@ -613,6 +617,7 @@ footer a{color:#e4dadd}
 <script>
 (function(){
   var ENDPOINT='https://api.web3forms.com/submit', KEY='bd4f0691-274a-4649-93d2-f56d2e4d3683';
+  var CONSENT='Yes, please email me occasional practical tips and news about Ichiban\'s services. I can unsubscribe at any time.';
   var FILES={report:{name:'Sample SQL Server health check report',url:'/downloads/ichiban-sample-sql-server-health-check-report.pdf'},
              checklist:{name:'10 signs your SQL Server needs attention',url:'/downloads/ichiban-10-signs-your-sql-server-needs-attention.pdf'}};
   Array.prototype.forEach.call(document.querySelectorAll('.dl-form'),function(form){
@@ -631,7 +636,8 @@ footer a{color:#e4dadd}
       btn.disabled=true; say('','Preparing your download…');
       fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
         body:JSON.stringify({access_key:KEY,subject:'Website download: '+res.name,from_name:'Ichiban Consulting website',
-          name:f.name.value.trim(),email:f.email.value.trim(),replyto:f.email.value.trim(),company:f.company.value.trim(),download:res.name})})
+          name:f.name.value.trim(),email:f.email.value.trim(),replyto:f.email.value.trim(),company:f.company.value.trim(),download:res.name,
+          marketing_consent:f.marketing.checked?'Yes (ticked: "'+CONSENT+'")':'No (box not ticked)'})})
       .catch(function(){})
       .then(function(){
         say('ok','Thank you. Your download should open now. If it doesn\'t: '+link+'.');
