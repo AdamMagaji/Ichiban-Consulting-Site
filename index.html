@@ -127,6 +127,36 @@ section.alt{background:var(--mist)}
 .steps span{color:var(--muted);font-size:1rem}
 
 /* platforms */
+.plat-list{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px;padding:0;list-style:none}
+.plat-list li{font-family:var(--display);font-weight:700;font-size:.95rem;padding:10px 16px;border:2px solid var(--ink);background:var(--paper)}
+.plat-list li.main{background:var(--ink);color:#fff}
+details.toolset{border-top:1px solid var(--line);padding-top:14px}
+details.toolset summary{cursor:pointer;font-family:var(--display);font-weight:700;font-size:.95rem;color:var(--maroon);list-style:none;display:inline-flex;gap:8px;align-items:center}
+details.toolset summary::-webkit-details-marker{display:none}
+details.toolset summary::after{content:"+";font-size:1.2rem;line-height:1}
+details.toolset[open] summary::after{content:"\2212"}
+details.toolset .tablewrap{margin-top:16px}
+.also{margin-top:0;display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
+.also b{font-family:var(--display);font-weight:700;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.also p{color:var(--muted);font-size:.98rem;margin:0}
+/* time zone */
+.tz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.mkt{border-top:2px solid var(--ink);padding-top:20px;display:grid;gap:12px;align-content:start}
+.mkt .role{font-family:var(--display);font-weight:600;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--maroon)}
+.mkt h3{font-size:1.25rem}
+.mkt-p{color:var(--muted)}
+.mkt-list{margin:0;padding:0;list-style:none;display:grid;gap:0}
+.mkt-list li{padding:12px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:.98rem}
+.mkt-list b{color:var(--ink)}
+.tz-day{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.tz-day li{display:grid;grid-template-columns:120px 120px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);font-size:.95rem;align-items:baseline}
+.tz-day .t{font-family:var(--display);font-weight:700;font-variant-numeric:tabular-nums}
+.tz-day .us{color:var(--muted);font-variant-numeric:tabular-nums}
+.tz-day .what{color:var(--ink)}
+.tz-head{display:grid;grid-template-columns:120px 120px 1fr;gap:14px;font-family:var(--display);font-weight:600;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding-bottom:8px}
+.tz-note{font-size:.88rem;color:var(--muted);margin-top:14px}
+.story{margin-top:6px;padding-left:18px;border-left:3px solid var(--maroon);color:var(--ink);font-size:1.12rem;max-width:68ch}
+.story .sig{display:block;margin-top:8px;font-family:var(--display);font-weight:600;font-size:.82rem;color:var(--maroon)}
 table.eco{width:100%;border-collapse:collapse;border-top:2px solid var(--ink)}
 table.eco th,table.eco td{text-align:left;padding:16px 16px 16px 0;border-bottom:1px solid var(--line);vertical-align:top}
 table.eco th{font-family:var(--display);font-weight:700;font-size:.92rem;width:26%}
@@ -211,7 +241,9 @@ footer a{color:#e4dadd}
 .faq details p{margin:12px 0 0;color:var(--muted);max-width:70ch}
 @media (max-width:560px){.form .row2{grid-template-columns:1fr}}
 @media (max-width:860px){
-  .hero .wrap,.hc,.team,.contact .wrap,.svc.lead,.res{grid-template-columns:1fr}
+  .hero .wrap,.hc,.team,.contact .wrap,.svc.lead,.res,.tz{grid-template-columns:1fr}
+  .tz{gap:32px}
+  .also{grid-template-columns:1fr;gap:6px}
   .hero .wrap{padding-top:48px;padding-bottom:56px}
   .bands{opacity:.12;width:70vw}
   .svc,.svc:nth-child(n+2),.svc.lead{grid-column:span 6;padding-right:0}
@@ -233,6 +265,7 @@ footer a{color:#e4dadd}
   .areas{grid-template-columns:1fr}
   dl div{grid-template-columns:1fr;gap:2px}
   table.eco th{width:36%}
+  .tz-day li,.tz-head{grid-template-columns:88px 92px 1fr;gap:10px;font-size:.88rem}
 }
 </style>
 </head>
@@ -249,7 +282,7 @@ footer a{color:#e4dadd}
       <div class="nav-links" id="main-nav-links">
         <a href="#services">Services</a>
         <a href="#health-check">Health Check</a>
-        <a href="#platforms">Platforms</a>
+        <a href="#working-hours">Working hours</a>
         <a href="#about">About</a>
         <a href="#faq">FAQ</a>
       </div>
@@ -265,7 +298,7 @@ footer a{color:#e4dadd}
     <div>
       <p class="eyebrow">Data &middot; Security &middot; Support</p>
       <h1>Senior database expertise, <em>without the full-time hire</em>.</h1>
-      <p class="lede">Ichiban Consulting keeps the databases your business runs on fast, secure and recoverable, led by Microsoft SQL Server. When you need more, we also support the software, data and IT around them.</p>
+      <p class="lede">Ichiban Consulting keeps the databases your business runs on fast, secure and recoverable, led by Microsoft SQL Server.</p>
       <div class="cta">
         <a class="btn" href="https://calendar.google.com/appointments/schedules/AcZssZ00iM_KBX7V7hqMZwI9pLVjc8c_EHfRGx-OCEGYrWK8mQz75bTTYxCUcFgzrUYw2rLfT1lQIGaz" target="_blank" rel="noopener">Book a free 30-minute call</a>
         <a class="btn ghost" href="#health-check">See the health check</a>
@@ -295,13 +328,12 @@ footer a{color:#e4dadd}
   <div class="wrap">
     <div class="head">
       <p class="eyebrow">Services</p>
-      <h2>Databases first, with the wider IT support around them</h2>
-      <p class="lede">Database work is what we do best and where most clients start. Our other services are there when your projects reach beyond the database, delivered by the same senior team.</p>
+      <h2>Database specialists, from first health check to ongoing care</h2>
+      <p class="lede">Databases are what we do. Most clients start with a fixed-price health check, then keep us on a monthly plan as their part-time senior DBA.</p>
     </div>
     <div class="services">
       <article class="svc lead">
         <div>
-          <p class="n">01</p>
           <h3>Database administration and health checks</h3>
         </div>
         <div style="display:grid;gap:12px">
@@ -316,36 +348,51 @@ footer a{color:#e4dadd}
           </ul>
         </div>
       </article>
-      <article class="svc">
-        <p class="n">02</p>
-        <h3>AI strategy and modernization</h3>
-        <p>Generative AI workflows and prompt engineering that take real work out of your operations, chosen for business value and introduced safely.</p>
-      </article>
-      <article class="svc">
-        <p class="n">03</p>
-        <h3>Enterprise software architecture</h3>
-        <p>Robust applications in C#, Java and Python, including XML batch database systems and high-stakes financial applications.</p>
-      </article>
-      <article class="svc">
-        <p class="n">04</p>
-        <h3>Data analytics, mining and integration</h3>
-        <p>Analysis and data mining that surface the patterns in your data, automated pipelines between your systems, and reporting that decision-makers can read and trust.</p>
-      </article>
-      <article class="svc">
-        <p class="n">05</p>
-        <h3>Security and compliance infrastructure</h3>
-        <p>Stronger security posture across firewalls, endpoints and servers, with configurations documented for your regulatory requirements.</p>
-      </article>
-      <article class="svc">
-        <p class="n">06</p>
-        <h3>IT training and workshops</h3>
-        <p>Practical sessions that build your team's skills in AI tools, data and everyday technology, delivered live online or in person.</p>
-      </article>
+    </div>
+    <div class="also">
+      <b>Also available</b>
+      <p>AI strategy, software architecture (C#, Java, Python), data analytics and integration, security and compliance reviews, IT training, and hands-on IT support and device setup. <a href="#contact">Ask us</a> if your project reaches beyond the database.</p>
     </div>
   </div>
 </section>
 
-<section id="health-check" class="alt">
+<section id="working-hours" class="alt">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Working hours</p>
+      <h2>Planned work that stays out of your way, wherever you are</h2>
+      <p class="lede">We&rsquo;re a Nigerian company working with businesses at home and abroad. Wherever you are, the changes you approve are scheduled around your business day, never sprung on you in the middle of it.</p>
+    </div>
+    <div class="tz">
+      <article class="mkt">
+        <p class="role">In Nigeria</p>
+        <h3>Your time zone, your currency</h3>
+        <ul class="mkt-list">
+          <li><b>Same hours as your team.</b> We work Monday to Friday, 9 a.m. to 5 p.m., so questions get answered while your day is still running.</li>
+          <li><b>Planned work in a quiet window</b> you agree with us in advance, with a working backup confirmed first and a written summary after.</li>
+          <li><b>Invoiced in naira</b> by a company registered with the Corporate Affairs Commission (RC 9488369), under contracts governed by Nigerian law.</li>
+          <li><b>WhatsApp Business</b> for quick questions, alongside email and calls.</li>
+        </ul>
+      </article>
+      <article class="mkt">
+        <p class="role">In the United States</p>
+        <h3>Your maintenance, done before your team starts work</h3>
+        <p class="mkt-p">Nigeria is 6 to 7 hours ahead of US Central time, so our normal working morning falls in your early hours. Patching, index and statistics maintenance and restore tests can run while your offices are closed.</p>
+        <div class="tz-head" aria-hidden="true"><span>Nigeria</span><span>US Central</span><span>A typical maintenance day</span></div>
+        <ul class="tz-day">
+          <li><span class="t">9:00 a.m.</span><span class="us">2:00 a.m.</span><span class="what">Confirm a working backup, start the approved changes</span></li>
+          <li><span class="t">1:00 p.m.</span><span class="us">6:00 a.m.</span><span class="what">Verify, then send you a written summary</span></li>
+          <li><span class="t">2:00 p.m.</span><span class="us">7:00 a.m.</span><span class="what">Your team starts the day on a finished job</span></li>
+          <li><span class="t">To 5:00 p.m.</span><span class="us">To 10:00 a.m.</span><span class="what">Still at our desks for your questions</span></li>
+        </ul>
+        <p class="tz-note">US Central standard time; add an hour on the US side during daylight saving time. Invoiced in US dollars.</p>
+      </article>
+    </div>
+    <p class="tz-note" style="margin-top:28px"><b>Somewhere else?</b> We plan around your time zone the same way, and invoice in US dollars. For every client, this is scheduled work you approve in advance, during our business hours (Monday to Friday, 9 a.m. to 5 p.m. Nigeria time). It is not round-the-clock emergency cover.</p>
+  </div>
+</section>
+
+<section id="health-check">
   <div class="wrap">
     <div class="head">
       <p class="eyebrow">Where most clients start</p>
@@ -377,41 +424,30 @@ footer a{color:#e4dadd}
   </div>
 </section>
 
-<section id="platforms">
+<section id="platforms" class="alt">
   <div class="wrap">
     <div class="head">
       <p class="eyebrow">Platforms</p>
-      <h2>The technology we work with</h2>
+      <h2>The databases we run</h2>
+      <p class="lede">Microsoft SQL Server first, with the same senior care for Snowflake, PostgreSQL and MySQL.</p>
     </div>
-    <div class="tablewrap">
-    <table class="eco">
-      <tr><th scope="row">Databases and data</th><td>Microsoft SQL Server, Snowflake, PostgreSQL, MySQL, XML databases, Altova MapForce, XMLSpy, Tableau, IBM Watson Analytics, KNIME</td></tr>
-      <tr><th scope="row">AI and cloud</th><td>AWS, Azure AI, Google AI, prompt engineering</td></tr>
-      <tr><th scope="row">Development</th><td>C#, ASP.NET, Java, Python, PHP, XML</td></tr>
-      <tr><th scope="row">Operating systems and office software</th><td>Windows, Linux, Microsoft Office</td></tr>
-      <tr><th scope="row">Infrastructure and security</th><td>VMware, Hyper-V, Linux and Apache, SonicWALL, VIPRE</td></tr>
-    </table>
-    </div>
-  </div>
-</section>
-
-<section id="local-support" class="alt">
-  <div class="wrap">
-    <div class="head">
-      <p class="eyebrow">IT support</p>
-      <h2>Hands-on help, on site or guided remotely</h2>
-      <p class="lede">Alongside our consulting work, we look after the everyday technology businesses run on. Where we cannot be on site, we guide your team step by step by phone or live video.</p>
-    </div>
-    <div class="team stack">
-      <article class="person">
-        <h3>IT support and troubleshooting</h3>
-        <p>Fast diagnosis and repair when systems, networks or applications misbehave, with a clear explanation of the cause and how to prevent a repeat.</p>
-      </article>
-      <article class="person">
-        <h3>Device, hardware and software setup</h3>
-        <p>Computers, servers and network devices set up properly from day one, including operating systems, Microsoft Office and the other software your team relies on.</p>
-      </article>
-    </div>
+    <ul class="plat-list">
+      <li class="main">Microsoft SQL Server</li>
+      <li>Snowflake</li>
+      <li>PostgreSQL</li>
+      <li>MySQL</li>
+    </ul>
+    <details class="toolset">
+      <summary>Full toolset</summary>
+      <div class="tablewrap">
+      <table class="eco">
+        <tr><th scope="row">Databases and data</th><td>Microsoft SQL Server, Snowflake, PostgreSQL, MySQL, XML databases, Altova MapForce, XMLSpy, Tableau, IBM Watson Analytics, KNIME</td></tr>
+        <tr><th scope="row">AI and cloud</th><td>AWS, Azure AI, Google AI, prompt engineering</td></tr>
+        <tr><th scope="row">Development</th><td>C#, ASP.NET, Java, Python, PHP, XML</td></tr>
+        <tr><th scope="row">Operating systems and office software</th><td>Windows, Linux, Microsoft Office</td></tr>
+        <tr><th scope="row">Infrastructure and security</th><td>VMware, Hyper-V, Linux and Apache, SonicWALL, VIPRE</td></tr>
+      </table>
+    </details>
   </div>
 </section>
 
@@ -420,6 +456,7 @@ footer a{color:#e4dadd}
     <div class="head">
       <p class="eyebrow">About</p>
       <h2>A senior consultant does the work</h2>
+      <p class="story">&ldquo;For years I ran IT for a US firm that processed state tax payments and handled sensitive financial data, where a failed backup was never an option. I started Ichiban so smaller companies could get that same senior database care without paying for a full-time hire.&rdquo; <span class="sig">&mdash; Adamu Mohammed, founder</span></p>
     </div>
     <div class="team">
       <article class="person">
@@ -508,9 +545,10 @@ footer a{color:#e4dadd}
       <details><summary>Will you change anything without asking?</summary><p>No. Health checks are read-only and change nothing on your servers. Every fix is estimated in writing and approved by you before work starts, and we confirm a working backup before any change to a production system.</p></details>
       <details><summary>Will you sign our NDA?</summary><p>Yes. We have our own mutual NDA, and we're happy to review and sign yours before you share anything.</p></details>
       <details><summary>How do you protect our data?</summary><p>We access only what the work needs, never copy data to personal devices, keep credentials secure, and return or delete anything we hold when the work ends. Our contracts include confidentiality and data-protection terms, and our <a href="/privacy/">privacy policy</a> explains how we handle personal data.</p></details>
-      <details><summary>Where are you based, and what hours do you work?</summary><p>We're registered in Nigeria and work remotely with clients in the United States, Nigeria and beyond. Nigeria is 6 to 7 hours ahead of US Central time, so planned maintenance can run outside your business hours.</p></details>
+      <details><summary>Where are you based, and what hours do you work?</summary><p>We're registered in Nigeria and work remotely with clients in Nigeria, the United States and beyond. Our hours are Monday to Friday, 9 a.m. to 5 p.m. Nigeria time. For clients in Nigeria, that's your working day. For US clients, it's about 2 a.m. to 10 a.m. Central (3 a.m. to 11 a.m. during daylight saving time), so most of our day lands before your team starts and we're still around for your morning.</p></details>
+      <details><summary>Will maintenance interrupt our business day?</summary><p>It shouldn't. For US clients, because Nigeria is 6 to 7 hours ahead of US Central time, the planned work you approve, such as patching, index maintenance and restore tests, can be scheduled for your early morning, before your staff log on. For clients in Nigeria, we agree a quiet window with you in advance. We confirm a working backup first and send you a short summary when it's done. This is scheduled work during our business hours, not round-the-clock cover.</p></details>
       <details><summary>How long does a health check take?</summary><p>About five working days once access is set up, followed by a walkthrough call where we take your team through the report.</p></details>
-      <details><summary>How do we pay?</summary><p>By bank transfer in US dollars. Health checks are paid 50% upfront and 50% on delivery of the report. Support plans are billed monthly in advance and can be canceled with 30 days' notice.</p></details>
+      <details><summary>How do we pay?</summary><p>By bank transfer: in naira for clients in Nigeria, and in US dollars for clients in the US and elsewhere. Health checks are paid 50% upfront and 50% on delivery of the report. Support plans are billed monthly in advance and can be canceled with 30 days' notice.</p></details>
       <details><summary>Do you only work with SQL Server?</summary><p>SQL Server is our specialty, and we also work with PostgreSQL, MySQL and Snowflake. When your projects reach beyond the database, we support the software, data and IT around it too.</p></details>
       <details><summary>We're not sure we need a health check. Where do we start?</summary><p>Try the <a href="#resources">free checklist</a> first, or <a href="https://calendar.google.com/appointments/schedules/AcZssZ00iM_KBX7V7hqMZwI9pLVjc8c_EHfRGx-OCEGYrWK8mQz75bTTYxCUcFgzrUYw2rLfT1lQIGaz" target="_blank" rel="noopener">book a free 30-minute call</a> and tell us what's worrying you. There's no obligation.</p></details>
     </div>
