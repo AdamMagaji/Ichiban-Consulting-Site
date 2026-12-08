@@ -140,7 +140,14 @@ details.toolset .tablewrap{margin-top:16px}
 .also b{font-family:var(--display);font-weight:700;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .also p{color:var(--muted);font-size:.98rem;margin:0}
 /* time zone */
-.tz{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start}
+.tz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.mkt{border-top:2px solid var(--ink);padding-top:20px;display:grid;gap:12px;align-content:start}
+.mkt .role{font-family:var(--display);font-weight:600;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--maroon)}
+.mkt h3{font-size:1.25rem}
+.mkt-p{color:var(--muted)}
+.mkt-list{margin:0;padding:0;list-style:none;display:grid;gap:0}
+.mkt-list li{padding:12px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:.98rem}
+.mkt-list b{color:var(--ink)}
 .tz-day{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
 .tz-day li{display:grid;grid-template-columns:120px 120px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);font-size:.95rem;align-items:baseline}
 .tz-day .t{font-family:var(--display);font-weight:700;font-variant-numeric:tabular-nums}
@@ -275,7 +282,7 @@ footer a{color:#e4dadd}
       <div class="nav-links" id="main-nav-links">
         <a href="#services">Services</a>
         <a href="#health-check">Health Check</a>
-        <a href="#your-off-hours">Off-hours work</a>
+        <a href="#nigeria-and-us">Nigeria &amp; US</a>
         <a href="#about">About</a>
         <a href="#faq">FAQ</a>
       </div>
@@ -291,7 +298,7 @@ footer a{color:#e4dadd}
     <div>
       <p class="eyebrow">Data &middot; Security &middot; Support</p>
       <h1>Senior database expertise, <em>without the full-time hire</em>.</h1>
-      <p class="lede">Ichiban Consulting keeps the databases your business runs on fast, secure and recoverable, led by Microsoft SQL Server. Based in Nigeria, 6 to 7 hours ahead of US Central time, we do your planned maintenance before your team starts work.</p>
+      <p class="lede">Ichiban Consulting keeps the databases your business runs on fast, secure and recoverable, led by Microsoft SQL Server. Based in Nigeria, we work your business hours if you&rsquo;re in Nigeria and your off-hours if you&rsquo;re in the US.</p>
       <div class="cta">
         <a class="btn" href="https://calendar.google.com/appointments/schedules/AcZssZ00iM_KBX7V7hqMZwI9pLVjc8c_EHfRGx-OCEGYrWK8mQz75bTTYxCUcFgzrUYw2rLfT1lQIGaz" target="_blank" rel="noopener">Book a free 30-minute call</a>
         <a class="btn ghost" href="#health-check">See the health check</a>
@@ -349,25 +356,39 @@ footer a{color:#e4dadd}
   </div>
 </section>
 
-<section id="your-off-hours" class="alt">
-  <div class="wrap tz">
-    <div class="head" style="margin-bottom:0">
-      <p class="eyebrow">For US clients: our time zone, your advantage</p>
-      <h2>Your planned maintenance, done before your team starts work</h2>
-      <p class="lede">Nigeria is 6 to 7 hours ahead of US Central time. That means our normal working morning falls in your early hours, so the planned work you approve, such as patching, index and statistics maintenance and restore tests, can run while your offices are closed. Your staff arrive to a finished job and a short written summary.</p>
+<section id="nigeria-and-us" class="alt">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Clients in Nigeria and the United States</p>
+      <h2>Planned work that stays out of your way, wherever you are</h2>
+      <p class="lede">We&rsquo;re a Nigerian company working with businesses at home and in the US. Either way, the changes you approve are scheduled around your business day, never sprung on you in the middle of it.</p>
     </div>
-    <div>
-      <div class="tz-head" aria-hidden="true"><span>Nigeria</span><span>US Central</span><span>A typical maintenance day</span></div>
-      <ul class="tz-day">
-        <li><span class="t">9:00 a.m.</span><span class="us">2:00 a.m.</span><span class="what">Confirm a working backup, then start the approved changes</span></li>
-        <li><span class="t">11:00 a.m.</span><span class="us">4:00 a.m.</span><span class="what">Patching, index and statistics work, checks</span></li>
-        <li><span class="t">1:00 p.m.</span><span class="us">6:00 a.m.</span><span class="what">Verify, then send you a written summary</span></li>
-        <li><span class="t">2:00 p.m.</span><span class="us">7:00 a.m.</span><span class="what">Your team starts the day on a finished job</span></li>
-        <li><span class="t">Until 5:00 p.m.</span><span class="us">Until 10:00 a.m.</span><span class="what">Still at our desks for your questions</span></li>
-      </ul>
-      <p class="tz-note">Times shown for US Central standard time; add an hour on the US side during daylight saving time. This is scheduled work you approve in advance, during our business hours (Monday to Friday, 9 a.m. to 5 p.m. Nigeria time). It is not round-the-clock emergency cover.</p>
-      <p class="tz-note"><b>Clients in Nigeria:</b> we share your time zone, so we work the same hours as your team and schedule planned work for a quiet window you agree with us in advance.</p>
+    <div class="tz">
+      <article class="mkt">
+        <p class="role">In Nigeria</p>
+        <h3>Your time zone, your currency</h3>
+        <ul class="mkt-list">
+          <li><b>Same hours as your team.</b> We work Monday to Friday, 9 a.m. to 5 p.m., so questions get answered while your day is still running.</li>
+          <li><b>Planned work in a quiet window</b> you agree with us in advance, with a working backup confirmed first and a written summary after.</li>
+          <li><b>Invoiced in naira</b> by a company registered with the Corporate Affairs Commission (RC 9488369), under contracts governed by Nigerian law.</li>
+          <li><b>WhatsApp Business</b> for quick questions, alongside email and calls.</li>
+        </ul>
+      </article>
+      <article class="mkt">
+        <p class="role">In the United States</p>
+        <h3>Your maintenance, done before your team starts work</h3>
+        <p class="mkt-p">Nigeria is 6 to 7 hours ahead of US Central time, so our normal working morning falls in your early hours. Patching, index and statistics maintenance and restore tests can run while your offices are closed.</p>
+        <div class="tz-head" aria-hidden="true"><span>Nigeria</span><span>US Central</span><span>A typical maintenance day</span></div>
+        <ul class="tz-day">
+          <li><span class="t">9:00 a.m.</span><span class="us">2:00 a.m.</span><span class="what">Confirm a working backup, start the approved changes</span></li>
+          <li><span class="t">1:00 p.m.</span><span class="us">6:00 a.m.</span><span class="what">Verify, then send you a written summary</span></li>
+          <li><span class="t">2:00 p.m.</span><span class="us">7:00 a.m.</span><span class="what">Your team starts the day on a finished job</span></li>
+          <li><span class="t">To 5:00 p.m.</span><span class="us">To 10:00 a.m.</span><span class="what">Still at our desks for your questions</span></li>
+        </ul>
+        <p class="tz-note">US Central standard time; add an hour on the US side during daylight saving time. Invoiced in US dollars.</p>
+      </article>
     </div>
+    <p class="tz-note" style="margin-top:28px">For every client, this is scheduled work you approve in advance, during our business hours (Monday to Friday, 9 a.m. to 5 p.m. Nigeria time). It is not round-the-clock emergency cover.</p>
   </div>
 </section>
 
@@ -524,10 +545,10 @@ footer a{color:#e4dadd}
       <details><summary>Will you change anything without asking?</summary><p>No. Health checks are read-only and change nothing on your servers. Every fix is estimated in writing and approved by you before work starts, and we confirm a working backup before any change to a production system.</p></details>
       <details><summary>Will you sign our NDA?</summary><p>Yes. We have our own mutual NDA, and we're happy to review and sign yours before you share anything.</p></details>
       <details><summary>How do you protect our data?</summary><p>We access only what the work needs, never copy data to personal devices, keep credentials secure, and return or delete anything we hold when the work ends. Our contracts include confidentiality and data-protection terms, and our <a href="/privacy/">privacy policy</a> explains how we handle personal data.</p></details>
-      <details><summary>Where are you based, and what hours do you work?</summary><p>We're registered in Nigeria and work remotely with clients in the United States, Nigeria and beyond. Our hours are Monday to Friday, 9 a.m. to 5 p.m. Nigeria time, which is about 2 a.m. to 10 a.m. US Central (3 a.m. to 11 a.m. during daylight saving time). So most of our working day lands before your team starts, and we're still around for your morning.</p></details>
-      <details><summary>Will maintenance interrupt our business day?</summary><p>It shouldn't. Because Nigeria is 6 to 7 hours ahead of US Central time, the planned work you approve, such as patching, index maintenance and restore tests, can be scheduled for your early morning, before your staff log on. We confirm a working backup first and send you a short summary when it's done. This is scheduled work during our business hours, not round-the-clock cover.</p></details>
+      <details><summary>Where are you based, and what hours do you work?</summary><p>We're registered in Nigeria and work remotely with clients in Nigeria, the United States and beyond. Our hours are Monday to Friday, 9 a.m. to 5 p.m. Nigeria time. For clients in Nigeria, that's your working day. For US clients, it's about 2 a.m. to 10 a.m. Central (3 a.m. to 11 a.m. during daylight saving time), so most of our day lands before your team starts and we're still around for your morning.</p></details>
+      <details><summary>Will maintenance interrupt our business day?</summary><p>It shouldn't. For US clients, because Nigeria is 6 to 7 hours ahead of US Central time, the planned work you approve, such as patching, index maintenance and restore tests, can be scheduled for your early morning, before your staff log on. For clients in Nigeria, we agree a quiet window with you in advance. We confirm a working backup first and send you a short summary when it's done. This is scheduled work during our business hours, not round-the-clock cover.</p></details>
       <details><summary>How long does a health check take?</summary><p>About five working days once access is set up, followed by a walkthrough call where we take your team through the report.</p></details>
-      <details><summary>How do we pay?</summary><p>By bank transfer in US dollars. Health checks are paid 50% upfront and 50% on delivery of the report. Support plans are billed monthly in advance and can be canceled with 30 days' notice.</p></details>
+      <details><summary>How do we pay?</summary><p>By bank transfer: in naira for clients in Nigeria, and in US dollars for clients in the US and elsewhere. Health checks are paid 50% upfront and 50% on delivery of the report. Support plans are billed monthly in advance and can be canceled with 30 days' notice.</p></details>
       <details><summary>Do you only work with SQL Server?</summary><p>SQL Server is our specialty, and we also work with PostgreSQL, MySQL and Snowflake. When your projects reach beyond the database, we support the software, data and IT around it too.</p></details>
       <details><summary>We're not sure we need a health check. Where do we start?</summary><p>Try the <a href="#resources">free checklist</a> first, or <a href="https://calendar.google.com/appointments/schedules/AcZssZ00iM_KBX7V7hqMZwI9pLVjc8c_EHfRGx-OCEGYrWK8mQz75bTTYxCUcFgzrUYw2rLfT1lQIGaz" target="_blank" rel="noopener">book a free 30-minute call</a> and tell us what's worrying you. There's no obligation.</p></details>
     </div>
