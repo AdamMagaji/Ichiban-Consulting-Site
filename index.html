@@ -232,6 +232,16 @@ footer a{color:#e4dadd}
 .dl-form .dl-status.ok{color:var(--ink)}
 .dl-form .dl-status a{color:var(--maroon);font-weight:700}
 .dl-form .small{font-size:.8rem;color:var(--muted);margin:0}
+.selfcheck{margin-top:18px;font-size:.98rem}
+.selfcheck a{font-family:var(--display);font-weight:600;color:var(--maroon);text-decoration:none;border-bottom:1px solid currentColor}
+.selfcheck a:hover{color:var(--maroon-deep)}
+.score-strip{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:24px;align-items:center;margin:0 0 40px;padding:22px 24px;background:#fff;border:1px solid var(--ink);border-left:6px solid var(--maroon);text-decoration:none;color:var(--ink)}
+.score-strip .ss-tag{font-family:var(--display);font-weight:700;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;background:var(--ink);color:#fff;padding:5px 9px;white-space:nowrap}
+.score-strip .ss-body{display:grid;gap:4px}
+.score-strip .ss-body b{font-family:var(--display);font-size:1.15rem}
+.score-strip .ss-body span{color:var(--muted);font-size:.98rem}
+.score-strip:hover .btn{background:var(--maroon-deep);border-color:var(--maroon-deep)}
+@media (max-width:760px){.score-strip{grid-template-columns:1fr;gap:12px;justify-items:start}}
 .faq{display:grid;gap:0;max-width:820px;border-top:1px solid var(--line)}
 .faq details{border-bottom:1px solid var(--line);padding:18px 0}
 .faq summary{cursor:pointer;font-family:var(--display);font-weight:700;font-size:1.02rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
@@ -303,6 +313,7 @@ footer a{color:#e4dadd}
         <a class="btn" href="https://calendar.google.com/appointments/schedules/AcZssZ00iM_KBX7V7hqMZwI9pLVjc8c_EHfRGx-OCEGYrWK8mQz75bTTYxCUcFgzrUYw2rLfT1lQIGaz" target="_blank" rel="noopener">Book a free 30-minute call</a>
         <a class="btn ghost" href="#health-check">See the health check</a>
       </div>
+      <p class="selfcheck"><a href="/score/">Not sure where you stand? Score your database in about 2 minutes <span aria-hidden="true">&rarr;</span></a></p>
       <div class="facts">
         <div><b>12+ years</b>of hands-on database work</div>
         <div class="plat-fact"><b>4 Platforms</b>SQL Server, Snowflake, <br>PostgreSQL, MySQL</div>
@@ -495,8 +506,13 @@ footer a{color:#e4dadd}
     <div class="head">
       <p class="eyebrow">Free resources</p>
       <h2>See exactly what you'd get, before you spend a cent</h2>
-      <p class="lede">Download a full sample health check report, or check your own database in ten minutes with our free checklist.</p>
+      <p class="lede">Score your database online in about 2 minutes, download a full sample health check report, or take our printable ten-minute checklist.</p>
     </div>
+    <a class="score-strip" href="/score/">
+      <span class="ss-tag">New &middot; Online</span>
+      <span class="ss-body"><b>The Owner&rsquo;s Database Score</b><span>13 plain-language questions across the six areas a health check reviews. See your score and what to ask your IT team first, right on screen. No email needed.</span></span>
+      <span class="btn">Score my database</span>
+    </a>
     <div class="res">
       <article class="card">
         <h3>Sample health check report <small>PDF, 5 pages</small></h3>
@@ -548,7 +564,7 @@ footer a{color:#e4dadd}
       <details><summary>Where are you based, and will maintenance interrupt our day?</summary><p>We're a Nigerian company working remotely with clients in Nigeria, the United States and beyond, Monday to Friday, 9 a.m. to 5 p.m. Nigeria time. Planned work you approve is scheduled around your business day: for US clients, our morning is your early hours (about 2 a.m. to 7 a.m. Central), and for clients in Nigeria we agree a quiet window in advance. We confirm a working backup first and send a short summary after. It's scheduled work during our business hours, not round-the-clock cover.</p></details>
       <details><summary>How long does a health check take?</summary><p>About five working days once access is set up, followed by a walkthrough call where we take your team through the report.</p></details>
       <details><summary>How do we pay?</summary><p>By bank transfer: in naira for clients in Nigeria, and in US dollars for clients in the US and elsewhere. Health checks are paid 50% upfront and 50% on delivery of the report. Support plans are billed monthly in advance and can be canceled with 30 days' notice.</p></details>
-      <details><summary>We're not sure we need a health check. Where do we start?</summary><p>Try the <a href="#resources">free checklist</a> first, or <a href="https://calendar.google.com/appointments/schedules/AcZssZ00iM_KBX7V7hqMZwI9pLVjc8c_EHfRGx-OCEGYrWK8mQz75bTTYxCUcFgzrUYw2rLfT1lQIGaz" target="_blank" rel="noopener">book a free 30-minute call</a> and tell us what's worrying you. There's no obligation.</p></details>
+      <details><summary>We're not sure we need a health check. Where do we start?</summary><p>Try the <a href="/score/">two-minute database score</a> or the <a href="#resources">free checklist</a> first, or <a href="https://calendar.google.com/appointments/schedules/AcZssZ00iM_KBX7V7hqMZwI9pLVjc8c_EHfRGx-OCEGYrWK8mQz75bTTYxCUcFgzrUYw2rLfT1lQIGaz" target="_blank" rel="noopener">book a free 30-minute call</a> and tell us what's worrying you. There's no obligation.</p></details>
     </div>
   </div>
 </section>
