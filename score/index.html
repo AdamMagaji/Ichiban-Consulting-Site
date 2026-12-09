@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Score your database in about 2 minutes | Ichiban Consulting Ltd</title>
+<meta name="description" content="The Owner's Database Score: 13 clear questions about your backups, security, maintenance, patching, performance and capacity. Free, about 2 minutes, results on screen, no email needed.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ichibanconsulting.com/score/">
+<meta property="og:title" content="Score your database in about 2 minutes | Ichiban Consulting">
+<meta property="og:description" content="13 clear questions for owners and finance leads. Free, results on screen, no email needed.">
+<meta property="og:image" content="https://ichibanconsulting.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@ichiban_consult">
+<link rel="canonical" href="https://ichibanconsulting.com/score/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjYwIDM4IDI3MiAyOTYiPjxkZWZzPgogIDxsaW5lYXJHcmFkaWVudCBpZD0iYmFuZCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSI2NSIgeTE9IjAiIHgyPSIzMjciIHkyPSIwIj4KICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzE2MTIxNCIvPgogICAgPHN0b3Agb2Zmc2V0PSIwLjU1IiBzdG9wLWNvbG9yPSIjMTYxMjE0Ii8+CiAgICA8c3RvcCBvZmZzZXQ9IjAuNzQiIHN0b3AtY29sb3I9IiM3YTFmMzYiLz4KICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzdhMWYzNiIvPgogIDwvbGluZWFyR3JhZGllbnQ+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJoZWFkIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjI1MCIgeTE9IjkwIiB4Mj0iMzIwIiB5Mj0iMTUwIj4KICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzdhMWYzNiIvPgogICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNTYxMDFmIi8+CiAgPC9saW5lYXJHcmFkaWVudD4KICA8bGluZWFyR3JhZGllbnQgaWQ9Im9uZSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIxNTAiIHkxPSI0MyIgeDI9IjIyNSIgeTI9IjE4NiI+CiAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyZTI2MjkiLz4KICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE2MTIxNCIvPgogIDwvbGluZWFyR3JhZGllbnQ+CjwvZGVmcz4KICA8ZyBzdHJva2U9IiM3YTFmMzYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIj4KICAgIDxsaW5lIHgxPSIxNTAiIHkxPSIyNTciIHgyPSIyNzgiIHkyPSIyNjIiLz4KICAgIDxsaW5lIHgxPSIxNTAiIHkxPSIyNTciIHgyPSIxOTYiIHkyPSIzMjgiLz4KICAgIDxsaW5lIHgxPSIyNzgiIHkxPSIyNjIiIHgyPSIxOTYiIHkyPSIzMjgiLz4KICAgIDxsaW5lIHgxPSIxNTAiIHkxPSIyNTciIHgyPSIxNDYiIHkyPSIyMDYiLz4KICAgIDxsaW5lIHgxPSIxNTAiIHkxPSIyNTciIHgyPSI4NCIgeTI9IjI2NiIvPgogICAgPGxpbmUgeDE9IjI3OCIgeTE9IjI2MiIgeDI9IjI4MyIgeTI9IjE1MCIvPgogICAgPGxpbmUgeDE9IjE5NiIgeTE9IjMyOCIgeDI9IjI3OSIgeTI9IjE1MCIvPgogICAgPGxpbmUgeDE9IjIxMCIgeTE9IjIyMyIgeDI9IjI3OCIgeTI9IjI2MiIvPgogIDwvZz4KICA8ZyBmaWxsPSIjN2ExZjM2Ij4KICAgIDxjaXJjbGUgY3g9IjE1MCIgY3k9IjI1NyIgcj0iOS41Ii8+CiAgICA8Y2lyY2xlIGN4PSIyNzgiIGN5PSIyNjIiIHI9IjkiLz4KICAgIDxjaXJjbGUgY3g9IjE5NiIgY3k9IjMyOCIgcj0iOS41Ii8+CiAgPC9nPgogIDxwYXRoIGZpbGw9InVybCgjb25lKSIgZD0iTTE1MCwxMDAgTDE1MCw3NSBDMTcxLDc1IDE4Niw2NCAxOTUsNDMgTDIyNSw0MyBMMjI1LDE1MCBMMTg3LDE4NiBMMTgzLDE4MiBMMTgzLDEwMCBaIi8+CiAgPHBhdGggZmlsbD0idXJsKCNiYW5kKSIgZD0iTTY1LDI0MSBMMTQ4LDE1NiBMMTg5LDE5NyBMMjY0LDEyMiBMMjg4LDE0MyBMMTg5LDI0NSBMMTQ3LDIwNSBMNjUsMjg5IFoiLz4KICA8cGF0aCBmaWxsPSJ1cmwoI2hlYWQpIiBkPSJNMjQzLDk4IEwzMjcsNzYgTDMxMCwxNjMgTDI4OCwxNDMgTDI2NCwxMjIgWiIvPgo8L3N2Zz4K">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/fontawesome.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/brands.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/solid.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Layout idea: white letterhead page; the diagonal black/maroon bands from the Ichiban
+     letterhead cut the hero's top-right corner; everything else stays quiet and ruled. */
+  color-scheme: light;
+  --ink:#141114;
+  --maroon:#6e1532;
+  --maroon-deep:#4c0d22;
+  --paper:#ffffff;
+  --mist:#f4f1f2;
+  --line:#ddd6d9;
+  --muted:#5d5458;
+  --crit:#9b1c1c; --high:#b45309; --med:#6b6470;
+  --display:"Montserrat","Avenir Next","Segoe UI",Arial,sans-serif;
+  --body:"Source Sans 3","Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --wrap:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--maroon)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--maroon);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+h2{font-size:clamp(1.6rem,3.2vw,2.3rem);font-weight:800;letter-spacing:-.01em;line-height:1.15}
+h3{font-size:1.05rem;font-weight:700;line-height:1.3}
+p{margin:0}
+.eyebrow{font-family:var(--display);font-weight:600;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--maroon)}
+.lede{font-size:1.15rem;color:var(--muted);max-width:62ch}
+
+/* header */
+header.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand img{width:46px;height:auto}
+.brand b{font-family:var(--display);font-weight:800;font-size:1rem;letter-spacing:.02em;display:block;line-height:1.1}
+.brand span{font-family:var(--display);font-weight:500;font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+nav a{font-family:var(--display);font-weight:600;font-size:.82rem;color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--maroon)}
+.nav-links{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.menu-toggle{display:none;font-family:var(--display);font-weight:700;font-size:.86rem;line-height:inherit;letter-spacing:.02em;background:transparent;color:var(--ink);border:2px solid var(--ink);padding:9px 16px;cursor:pointer}
+.menu-toggle::after{content:" \2630";}
+.menu-toggle[aria-expanded="true"]::after{content:" \2715";}
+.btn{display:inline-block;font-family:var(--display);font-weight:700;font-size:.86rem;letter-spacing:.02em;text-decoration:none;padding:13px 22px;border:2px solid var(--maroon);background:var(--maroon);color:#fff;transition:background .15s,color .15s}
+.btn:hover{background:var(--maroon-deep);border-color:var(--maroon-deep)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+nav .btn{padding:9px 16px;color:#fff}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.bands{position:absolute;top:0;right:0;width:min(46vw,560px);height:100%;pointer-events:none}
+.bands i{position:absolute;top:-20%;height:160%;transform:rotate(-38deg);transform-origin:top right}
+.bands .b1{right:-6%;width:34%;background:var(--ink)}
+.bands .b2{right:30%;width:7%;background:var(--maroon)}
+.bands .b3{right:39%;width:3%;background:#e4dfe1}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center;padding-top:72px;padding-bottom:72px}
+.hero h1{font-size:clamp(2.1rem,5vw,3.6rem);font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:14px 0 20px}
+.hero h1 em{font-style:normal;color:var(--maroon)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.facts{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:20px 40px;margin-top:36px;padding-top:20px;border-top:1px solid var(--line);max-width:640px}
+.facts div{font-size:.92rem;color:var(--muted);max-width:16ch}
+.facts .plat-fact{max-width:none;white-space:nowrap}
+.facts b{display:block;font-family:var(--display);font-weight:800;font-size:1.25rem;color:var(--ink)}
+
+/* scorecard */
+.card{background:var(--paper);border:1px solid var(--ink);box-shadow:10px 10px 0 var(--maroon);padding:22px}
+.card h3{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+.card h3 small{font-family:var(--body);font-weight:500;font-size:.78rem;color:var(--muted)}
+.card ul{list-style:none;margin:0;padding:0}
+.card li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.pill{font-family:var(--display);font-weight:700;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;padding:4px 9px;color:#fff;white-space:nowrap}
+.pill.c{background:var(--crit)} .pill.h{background:var(--high)} .pill.m{background:var(--med)}
+.card p{font-size:.82rem;color:var(--muted);margin-top:12px}
+
+section{padding:76px 0}
+section.alt{background:var(--mist)}
+.head{display:grid;gap:12px;margin-bottom:40px}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(6,1fr);gap:0;border-top:2px solid var(--ink)}
+.svc{grid-column:span 2;padding:26px 26px 30px 0;border-bottom:1px solid var(--line);display:grid;gap:10px;align-content:start}
+.svc.lead{grid-column:span 6;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px;padding-right:0}
+.svc.lead h3{font-size:1.5rem;font-weight:800}
+.svc .n{font-family:var(--display);font-weight:800;font-size:.8rem;color:var(--maroon);font-variant-numeric:tabular-nums}
+.svc p{color:var(--muted);font-size:1rem}
+.svc ul{margin:0;padding-left:18px;color:var(--muted);font-size:1rem;display:grid;gap:4px}
+.svc:nth-child(n+2){grid-column:span 3;padding-right:32px}
+.services .svc:last-child:nth-child(even){grid-column:span 6;padding-right:0}
+
+/* health check */
+.hc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+.areas{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:2px solid var(--ink)}
+.areas div{padding:16px 16px 16px 0;border-bottom:1px solid var(--line)}
+.areas b{font-family:var(--display);font-size:.92rem;display:block}
+.areas span{font-size:.92rem;color:var(--muted)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:22px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px}
+.steps li::before{content:counter(s);font-family:var(--display);font-weight:800;font-size:1.1rem;width:44px;height:44px;display:grid;place-items:center;background:var(--ink);color:#fff}
+.steps b{font-family:var(--display);font-size:1rem;display:block;margin-bottom:2px}
+.steps span{color:var(--muted);font-size:1rem}
+
+/* platforms */
+table.eco{width:100%;border-collapse:collapse;border-top:2px solid var(--ink)}
+table.eco th,table.eco td{text-align:left;padding:16px 16px 16px 0;border-bottom:1px solid var(--line);vertical-align:top}
+table.eco th{font-family:var(--display);font-weight:700;font-size:.92rem;width:26%}
+table.eco td{color:var(--muted)}
+.tablewrap{overflow-x:auto}
+
+/* team */
+.team{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.team.stack{grid-template-columns:1fr;gap:32px}
+.person{border-top:2px solid var(--ink);padding-top:20px;display:grid;gap:10px;align-content:start}
+.person .role{font-family:var(--display);font-weight:600;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--maroon)}
+.person h3{font-size:1.35rem;font-weight:800}
+.person p,.person li{color:var(--muted);font-size:1rem}
+.person ul{margin:4px 0 0;padding-left:18px;display:grid;gap:3px}
+
+/* contact */
+.contact{background:var(--ink);color:#fff}
+.contact .eyebrow{color:#e3a9bb}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:start}
+.contact p.lede{color:#cfc7ca}
+.contact .btn{border-color:#fff;background:#fff;color:var(--ink)}
+.contact .btn:hover{background:var(--maroon);border-color:var(--maroon);color:#fff}
+dl{margin:0;display:grid;gap:0;border-top:1px solid #4a4347}
+dl div{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid #4a4347}
+dt{font-family:var(--display);font-weight:600;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:#b9aeb2;padding-top:3px}
+dd{margin:0;overflow-wrap:anywhere}
+dd a{color:#fff}
+footer{background:var(--ink);color:#b9aeb2;font-size:.85rem;padding:22px 0 30px;border-top:1px solid #4a4347}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer .social{display:flex;gap:18px}
+footer .social a{color:#e4dadd;text-decoration:none;font-size:1.25rem;line-height:1}
+footer .social a:hover{color:#fff}
+.contact dd i{width:1.1em;margin-right:8px;text-align:center}
+.contact dd a{text-decoration:none}
+.contact dd a:hover{color:#e7b9c5}
+.contact dl div{grid-template-columns:1fr}
+.contact dt{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+
+/* contact form */
+.form{display:grid;gap:16px;position:relative}
+.form .row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form label{display:grid;gap:6px;align-content:end;font-family:var(--display);font-weight:600;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:#cfc7ca}
+.form .opt{text-transform:none;letter-spacing:0;font-weight:500;color:#9d9296}
+.form input,.form select,.form textarea{font:inherit;font-family:var(--body);font-size:1rem;font-weight:400;letter-spacing:0;text-transform:none;color:#fff;background:#231e21;border:1px solid #5a5156;padding:12px 13px;width:100%;border-radius:0}
+.form textarea{resize:vertical;min-height:120px}
+.form input:focus-visible,.form select:focus-visible,.form textarea:focus-visible{outline:2px solid #e3a9bb;outline-offset:1px;border-color:#e3a9bb}
+.form .bad{border-color:#f0a3a3}
+.send{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.send button{cursor:pointer;font-family:var(--display)}
+.send button[disabled]{opacity:.6;cursor:default}
+#cf-status{font-size:.95rem;color:#cfc7ca;flex:1 1 220px}
+#cf-status.ok{color:#a8e0b8}
+#cf-status.err{color:#f0a3a3}
+#cf-status a{color:#fff}
+@media (max-width:560px){.form .row2{grid-template-columns:1fr}}
+@media (max-width:860px){
+  .hero .wrap,.hc,.team,.contact .wrap,.svc.lead{grid-template-columns:1fr}
+  .hero .wrap{padding-top:48px;padding-bottom:56px}
+  .bands{opacity:.12;width:70vw}
+  .svc,.svc:nth-child(n+2),.svc.lead{grid-column:span 6;padding-right:0}
+  section{padding:56px 0}
+  nav{gap:10px;position:relative}
+  .menu-toggle{display:inline-block}
+  .nav-links{display:none;position:absolute;top:calc(100% + 11px);right:0;min-width:220px;flex-direction:column;align-items:stretch;gap:0;background:#fff;border:1px solid var(--line);box-shadow:0 12px 28px rgba(20,17,20,.12);padding:6px 0;z-index:20}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:13px 20px;font-size:.95rem;border-bottom:1px solid var(--line)}
+  .nav-links a:last-child{border-bottom:0}
+}
+@media (max-width:640px){
+  .facts{grid-template-columns:1fr;gap:16px}
+  .facts div,.facts .plat-fact{max-width:none;white-space:normal}
+  .facts br{display:none}
+}
+@media (max-width:460px){
+  .areas{grid-template-columns:1fr}
+  dl div{grid-template-columns:1fr;gap:2px}
+  table.eco th{width:36%}
+}
+</style>
+<style>
+footer a{color:#e4dadd}
+.score{padding:48px 0 80px}
+.score .wrap{max-width:880px}
+.intro{display:grid;gap:14px;margin-bottom:36px}
+.intro h1{font-size:clamp(2rem,4.4vw,3rem);font-weight:800;line-height:1.08;letter-spacing:-.02em}
+.promise{list-style:none;margin:6px 0 0;padding:16px 0 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 28px;font-size:.95rem;color:var(--muted)}
+.promise i{color:var(--maroon);margin-right:8px}
+.noscript{padding:16px;border:1px solid var(--line);background:var(--mist)}
+
+/* questions */
+.area{border-top:2px solid var(--ink);padding:22px 0 8px;margin:0 0 18px}
+.area-head{display:flex;align-items:baseline;gap:14px;margin-bottom:6px}
+.area-head .n{font-family:var(--display);font-weight:800;font-size:.8rem;color:var(--maroon);font-variant-numeric:tabular-nums}
+.area-head h2{font-size:1.3rem;font-weight:800}
+.area-why{color:var(--muted);font-size:.98rem;margin:0 0 6px}
+fieldset.q{border:0;margin:0;padding:18px 0;border-bottom:1px solid var(--line);min-width:0}
+fieldset.q legend{padding:0;font-family:var(--display);font-weight:700;font-size:1.02rem;line-height:1.35;margin-bottom:4px;float:left;width:100%}
+fieldset.q legend + *{clear:both}
+.q .hint{font-size:.92rem;color:var(--muted);margin:0 0 12px}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.opt{position:relative;display:block;cursor:pointer}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt span{display:flex;align-items:center;gap:10px;height:100%;padding:12px 14px;border:1px solid var(--line);background:#fff;font-size:.95rem;line-height:1.3;transition:border-color .12s,background .12s}
+.opt span::before{content:"";flex:0 0 16px;height:16px;border:2px solid var(--muted);border-radius:50%;background:#fff;box-sizing:border-box}
+.opt:hover span{border-color:var(--ink)}
+.opt input:focus-visible + span{outline:3px solid var(--maroon);outline-offset:2px}
+.opt input:checked + span{border-color:var(--maroon);background:#faf4f6;box-shadow:inset 0 0 0 1px var(--maroon)}
+.opt input:checked + span::before{border-color:var(--maroon);background:radial-gradient(circle,var(--maroon) 0 4px,#fff 5px)}
+fieldset.q.missing legend{color:var(--crit)}
+fieldset.q.missing .opt span{border-color:#e8b4b4}
+
+/* submit bar */
+.submitbar{position:sticky;bottom:0;z-index:5;display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-top:1px solid var(--line);padding:14px 0;margin-top:8px}
+.progress{flex:1 1 160px;height:6px;background:var(--mist);border:1px solid var(--line)}
+.progress span{display:block;height:100%;width:0;background:var(--maroon);transition:width .2s}
+.progress-text{font-size:.92rem;color:var(--muted);min-width:150px}
+.submitbar .btn{cursor:pointer;font-family:var(--display)}
+.submitbar.done{display:none}
+
+/* results */
+.results{scroll-margin-top:96px;margin-top:8px;padding-top:28px;border-top:2px solid var(--ink);outline:none}
+.res-top{display:grid;grid-template-columns:170px 1fr;gap:32px;align-items:center;margin-bottom:36px}
+.dial{position:relative;width:170px;height:170px}
+.dial svg{width:100%;height:100%;transform:rotate(-90deg)}
+.dial circle{fill:none;stroke-width:12}
+.dial .track{stroke:var(--mist)}
+.dial .arc{stroke:var(--maroon);stroke-linecap:butt;transition:stroke-dashoffset .8s ease-out}
+.dial-num{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.dial-num b{font-family:var(--display);font-weight:800;font-size:2.9rem;line-height:1;font-variant-numeric:tabular-nums}
+.dial-num span{font-size:.8rem;color:var(--muted);margin-top:4px}
+.verdict{display:grid;gap:10px}
+.verdict h2{font-size:clamp(1.35rem,2.8vw,1.8rem)}
+.band-title{font-family:var(--display);font-weight:700;font-size:1.1rem;color:var(--maroon)}
+.band-text{color:var(--muted)}
+.res-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.scorecard li{font-size:.95rem}
+.scorecard li .ar{display:grid;gap:1px}
+.scorecard li .ar small{font-size:.8rem;color:var(--muted)}
+.pill.g{background:#2f6b45}
+.firstfix h3{font-size:1.15rem;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+.fix-list{margin:0;padding:0;list-style:none;counter-reset:f}
+.fix-list li{counter-increment:f;display:grid;grid-template-columns:34px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.fix-list li::before{content:counter(f);font-family:var(--display);font-weight:800;font-size:.95rem;width:34px;height:34px;display:grid;place-items:center;background:var(--ink);color:#fff}
+.fix-list b{font-family:var(--display);font-size:.95rem;display:block;margin-bottom:3px}
+.fix-list span{display:block;color:var(--muted);font-size:.95rem;line-height:1.5}
+.fix-list em{font-style:normal;font-family:var(--display);font-weight:600;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--maroon);display:block;margin-bottom:2px}
+.fix-list li.more{display:block;counter-increment:none;padding-left:46px;color:var(--muted);font-size:.92rem}
+.fix-list li.more::before{content:none}
+.print-only{display:none}
+.fix-none{color:var(--muted);padding-top:14px}
+.next{margin-top:44px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:center;background:var(--mist);border-left:4px solid var(--maroon);padding:28px}
+.next h3{font-size:1.3rem;margin:6px 0 10px}
+.next p{color:var(--muted)}
+.next-actions{display:grid;gap:12px}
+.next-actions .btn{text-align:center}
+.next-small{font-size:.85rem}
+.res-tools{display:flex;gap:24px;flex-wrap:wrap;margin-top:24px}
+.linkbtn{background:none;border:0;padding:0;font:inherit;font-family:var(--display);font-weight:600;font-size:.9rem;color:var(--maroon);cursor:pointer}
+.linkbtn i{margin-right:6px}
+.linkbtn:hover{text-decoration:underline}
+.disclaimer{margin-top:28px;padding-top:16px;border-top:1px solid var(--line);font-size:.86rem;color:var(--muted)}
+.disclaimer b{color:var(--ink)}
+
+@media (max-width:860px){
+  .res-grid,.next{grid-template-columns:1fr}
+  .res-grid{gap:32px}
+}
+@media (max-width:640px){
+  .score{padding-top:32px}
+  .opts{grid-template-columns:1fr;gap:8px}
+  .res-top{grid-template-columns:96px 1fr;gap:18px;align-items:start;margin-bottom:28px}
+  .dial{width:96px;height:96px}
+  .verdict{display:contents}
+  .dial{grid-row:1 / span 2}
+  .verdict .eyebrow{grid-column:2;align-self:end}
+  .verdict h2{grid-column:2;font-size:1.2rem}
+  .band-title,.band-text{grid-column:1 / -1}
+  .res-top{row-gap:8px}
+  .dial svg circle{stroke-width:10}
+  .dial-num b{font-size:1.8rem}
+  .dial-num span{font-size:.66rem;margin-top:2px}
+  .next{padding:22px 18px}
+  .submitbar{gap:12px;flex-wrap:nowrap;padding:10px 0}
+  .submitbar .progress{display:none}
+  .submitbar .btn{flex:0 0 auto;padding:12px 18px}
+  .progress-text{min-width:0;flex:1 1 auto;font-size:.88rem}
+}
+@media print{
+  .print-only{display:block;margin-top:14px;font-size:.85rem;color:var(--muted)}
+  header.top,footer,.intro .promise,.quiz,.submitbar,.res-tools,.next-actions{display:none!important}
+  .score{padding:0}
+  .card{box-shadow:none}
+  .next{background:none;border:1px solid var(--line)}
+  .pill{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .dial .arc,.fix-list li::before{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/#home" aria-label="Ichiban Consulting Ltd, home">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjYwIDM4IDI3MiAyOTYiPjxkZWZzPgogIDxsaW5lYXJHcmFkaWVudCBpZD0iYmFuZCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSI2NSIgeTE9IjAiIHgyPSIzMjciIHkyPSIwIj4KICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzE2MTIxNCIvPgogICAgPHN0b3Agb2Zmc2V0PSIwLjU1IiBzdG9wLWNvbG9yPSIjMTYxMjE0Ii8+CiAgICA8c3RvcCBvZmZzZXQ9IjAuNzQiIHN0b3AtY29sb3I9IiM3YTFmMzYiLz4KICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzdhMWYzNiIvPgogIDwvbGluZWFyR3JhZGllbnQ+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJoZWFkIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjI1MCIgeTE9IjkwIiB4Mj0iMzIwIiB5Mj0iMTUwIj4KICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzdhMWYzNiIvPgogICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNTYxMDFmIi8+CiAgPC9saW5lYXJHcmFkaWVudD4KICA8bGluZWFyR3JhZGllbnQgaWQ9Im9uZSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIxNTAiIHkxPSI0MyIgeDI9IjIyNSIgeTI9IjE4NiI+CiAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyZTI2MjkiLz4KICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE2MTIxNCIvPgogIDwvbGluZWFyR3JhZGllbnQ+CjwvZGVmcz4KICA8ZyBzdHJva2U9IiM3YTFmMzYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIj4KICAgIDxsaW5lIHgxPSIxNTAiIHkxPSIyNTciIHgyPSIyNzgiIHkyPSIyNjIiLz4KICAgIDxsaW5lIHgxPSIxNTAiIHkxPSIyNTciIHgyPSIxOTYiIHkyPSIzMjgiLz4KICAgIDxsaW5lIHgxPSIyNzgiIHkxPSIyNjIiIHgyPSIxOTYiIHkyPSIzMjgiLz4KICAgIDxsaW5lIHgxPSIxNTAiIHkxPSIyNTciIHgyPSIxNDYiIHkyPSIyMDYiLz4KICAgIDxsaW5lIHgxPSIxNTAiIHkxPSIyNTciIHgyPSI4NCIgeTI9IjI2NiIvPgogICAgPGxpbmUgeDE9IjI3OCIgeTE9IjI2MiIgeDI9IjI4MyIgeTI9IjE1MCIvPgogICAgPGxpbmUgeDE9IjE5NiIgeTE9IjMyOCIgeDI9IjI3OSIgeTI9IjE1MCIvPgogICAgPGxpbmUgeDE9IjIxMCIgeTE9IjIyMyIgeDI9IjI3OCIgeTI9IjI2MiIvPgogIDwvZz4KICA8ZyBmaWxsPSIjN2ExZjM2Ij4KICAgIDxjaXJjbGUgY3g9IjE1MCIgY3k9IjI1NyIgcj0iOS41Ii8+CiAgICA8Y2lyY2xlIGN4PSIyNzgiIGN5PSIyNjIiIHI9IjkiLz4KICAgIDxjaXJjbGUgY3g9IjE5NiIgY3k9IjMyOCIgcj0iOS41Ii8+CiAgPC9nPgogIDxwYXRoIGZpbGw9InVybCgjb25lKSIgZD0iTTE1MCwxMDAgTDE1MCw3NSBDMTcxLDc1IDE4Niw2NCAxOTUsNDMgTDIyNSw0MyBMMjI1LDE1MCBMMTg3LDE4NiBMMTgzLDE4MiBMMTgzLDEwMCBaIi8+CiAgPHBhdGggZmlsbD0idXJsKCNiYW5kKSIgZD0iTTY1LDI0MSBMMTQ4LDE1NiBMMTg5LDE5NyBMMjY0LDEyMiBMMjg4LDE0MyBMMTg5LDI0NSBMMTQ3LDIwNSBMNjUsMjg5IFoiLz4KICA8cGF0aCBmaWxsPSJ1cmwoI2hlYWQpIiBkPSJNMjQzLDk4IEwzMjcsNzYgTDMxMCwxNjMgTDI4OCwxNDMgTDI2NCwxMjIgWiIvPgo8L3N2Zz4K" alt="Ichiban Consulting logo" width="46" height="50">
+      <div><b>ICHIBAN CONSULTING LTD</b><span>Data &middot; Security &middot; Support</span></div>
+    </a>
+    <nav aria-label="Main" id="main-nav">
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-nav-links">Menu</button>
+      <div class="nav-links" id="main-nav-links">
+        <a href="/#services">Services</a>
+        <a href="/#health-check">Health Check</a>
+        <a href="/#working-hours">Working Hours</a>
+        <a href="/#about">About</a>
+        <a href="/#faq">FAQ</a>
+      </div>
+      <a class="btn" href="/#contact">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<main class="score" id="top">
+  <div class="wrap">
+    <div class="intro">
+      <p class="eyebrow">Free self-check &middot; About 2 minutes</p>
+      <h1>The Owner&rsquo;s Database Score</h1>
+      <p class="lede">Thirteen clear questions about the database your business runs on. You don&rsquo;t need to be technical. If you don&rsquo;t know an answer, pick the &ldquo;not sure&rdquo; option; that tells you something too. Then see your score and what to ask your IT team first.</p>
+      <ul class="promise">
+        <li><i class="fa-solid fa-bolt" aria-hidden="true"></i>Results on screen right away</li>
+        <li><i class="fa-solid fa-envelope-circle-check" aria-hidden="true"></i>No email or sign-up needed</li>
+        <li><i class="fa-solid fa-lock" aria-hidden="true"></i>Your answers stay in your browser</li>
+      </ul>
+    </div>
+
+    <form id="quiz" class="quiz" novalidate>
+      <!-- Questions are written into this form by the script below, from the AREAS list. -->
+      <noscript><p class="noscript">This self-check needs JavaScript to work out your score. You can still <a href="/#resources">download the printable checklist</a> instead.</p></noscript>
+    </form>
+
+    <div class="submitbar" id="submitbar">
+      <div class="progress" aria-hidden="true"><span id="progress-fill"></span></div>
+      <p id="progress-text" class="progress-text" aria-live="polite">0 of 13 answered</p>
+      <button type="submit" form="quiz" class="btn" id="see-score">See my score</button>
+    </div>
+
+    <section id="results" class="results" hidden tabindex="-1" aria-labelledby="results-title">
+      <div class="res-top">
+        <div class="dial" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="52"/><circle id="dial-arc" class="arc" cx="60" cy="60" r="52"/></svg>
+          <div class="dial-num"><b id="score-num">0</b><span>out of 100</span></div>
+        </div>
+        <div class="verdict">
+          <p class="eyebrow">Your result</p>
+          <h2 id="results-title">Your Owner&rsquo;s Database Score: <span id="score-inline">0</span> out of 100</h2>
+          <p id="band-title" class="band-title"></p>
+          <p id="band-text" class="band-text"></p>
+        </div>
+      </div>
+
+      <div class="res-grid">
+        <article class="card scorecard">
+          <h3>Your scorecard <small>By review area</small></h3>
+          <ul id="area-list"></ul>
+          <p>The same six areas our SQL Server health check reviews. Ratings come only from your answers.</p>
+        </article>
+        <article class="firstfix">
+          <h3>What to ask your IT team first</h3>
+          <ol id="fix-list" class="fix-list"></ol>
+          <p id="fix-none" class="fix-none" hidden>Nothing stood out from your answers. Keep testing restores, keep the software supported, and run this check again in six months.</p>
+        </article>
+      </div>
+
+      <div class="next">
+        <div>
+          <p class="eyebrow">Want a professional answer?</p>
+          <h3>Turn a rough score into a clear plan</h3>
+          <p>Our SQL Server health check is a fixed-price, read-only review of all six areas and more. You get a scored report with the evidence behind every finding, a fix plan by priority, and a walkthrough call. Nothing on your servers is changed.</p>
+        </div>
+        <div class="next-actions">
+          <a class="btn" href="https://calendar.google.com/appointments/schedules/AcZssZ00iM_KBX7V7hqMZwI9pLVjc8c_EHfRGx-OCEGYrWK8mQz75bTTYxCUcFgzrUYw2rLfT1lQIGaz" target="_blank" rel="noopener">Book a free 30-minute call</a>
+          <a class="btn ghost" href="/#resources">Download the free sample report</a>
+          <p class="next-small">The call is free with no obligation. Bring your score and we&rsquo;ll talk through it.</p>
+        </div>
+      </div>
+
+      <div class="res-tools">
+        <button type="button" class="linkbtn" id="print-btn"><i class="fa-solid fa-print" aria-hidden="true"></i> Print or save as PDF</button>
+        <button type="button" class="linkbtn" id="restart-btn"><i class="fa-solid fa-rotate-left" aria-hidden="true"></i> Start over</button>
+      </div>
+
+      <p class="disclaimer"><b>Please note:</b> this score is a rough guide based only on your answers to thirteen questions. It is not a technical review, and it can&rsquo;t confirm that your systems are safe, or that they are at risk. Only a review of the systems themselves can do that. Your answers are not stored or sent anywhere; they disappear when you close or reload this page.</p>
+      <p class="print-only">Ichiban Consulting Ltd &middot; ichibanconsulting.com &middot; info@ichibanconsulting.com &middot; +1 (713) 429-7242 &middot; WhatsApp +234 907 292 2425</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Ichiban Consulting Ltd. Registered with the Corporate Affairs Commission of Nigeria, RC 9488369.</span>
+    <span>Data &middot; Security &middot; Support &nbsp;&middot;&nbsp; <a href="/privacy/">Privacy policy</a></span>
+    <span class="social">
+      <a href="https://www.instagram.com/ichibanconsulting/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+      <a href="https://x.com/ichiban_consult" target="_blank" rel="noopener" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+      <a href="tel:+17134297242" aria-label="Phone (US)"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
+      <a href="https://wa.me/2349072922425" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+    </span>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn=document.querySelector('.menu-toggle'), links=document.getElementById('main-nav-links');
+  if(!btn||!links) return;
+  function set(open){links.classList.toggle('open',open);btn.setAttribute('aria-expanded',open?'true':'false');}
+  btn.addEventListener('click',function(e){e.stopPropagation();set(!links.classList.contains('open'));});
+  links.addEventListener('click',function(e){if(e.target.tagName==='A') set(false);});
+  document.addEventListener('click',function(e){if(!links.contains(e.target)&&e.target!==btn) set(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape') set(false);});
+})();
+</script>
+<script>
+(function(){
+  // Each answer scores 2 (good), 1 (partly) or 0 (gap). ns marks answers that include "not sure".
+  var AREAS=[
+    {id:'backup',name:'Backup and recovery',why:'Can you get your data back, and how much would you lose?',qs:[
+      {id:'b1',q:'Has anyone restored one of your backups in the last 90 days, to prove it works?',
+       hint:'A backup job can report “success” for years while producing files that won’t restore.',
+       o:[['Yes, in the last 90 days',2],['Longer ago than that',1],['Never, or I’m not sure',0,1]],
+       fix:'Prove your backups restore',ask:'Ask for a test restore to a separate server, and a short note of how long it took and whether anything was missing.'},
+      {id:'b2',q:'Is a copy of your backups kept away from the database server, such as at another site or in the cloud?',
+       hint:'If backups sit on the same server or storage as the data, one failure, fire or ransomware attack can take out both.',
+       o:[['Yes, a separate copy is kept elsewhere',2],['Some, but not all of them',1],['No, or I’m not sure',0,1]],
+       fix:'Keep a copy of your backups somewhere else',ask:'Ask where the backups are stored, and whether at least one copy is kept off the server and out of reach of ransomware.'},
+      {id:'b3',q:'If the server failed right now, do you know how much recent work you would lose, and how long you would be down?',
+       hint:'For example: “no more than 15 minutes of orders, and back up within 4 hours.”',
+       o:[['Yes, it’s agreed and written down',2],['Roughly',1],['No idea',0,1]],
+       fix:'Agree how much data you can afford to lose',ask:'Ask: “If the server died now, how many minutes of work would we lose, and how long until we’re running again?” Then decide together whether that’s acceptable.'}
+    ]},
+    {id:'security',name:'Security',why:'Who can get in, and is sensitive data protected?',qs:[
+      {id:'s1',q:'How many people or applications have full admin rights to your database?',
+       hint:'Every extra admin account is another way in for an attacker, and another way for a mistake to take the system down.',
+       o:[['Only a few, and we have a written list',2],['Probably more than we need',1],['I don’t know',0,1]],
+       fix:'Cut admin access back to the few who need it',ask:'Ask for a list of every account with full admin rights, who uses each one, and which can be removed or reduced.'},
+      {id:'s2',q:'Is sensitive data, such as customer, payment or ID numbers, encrypted in the database and its backups?',
+       hint:'Regulators, auditors and cyber insurers increasingly expect it.',
+       o:[['Yes, and someone has confirmed it',2],['Some of it',1],['No, or I’m not sure',0,1]],
+       fix:'Find out what sensitive data is encrypted',ask:'Ask which parts of the database hold customer, payment or ID data, and whether that data and its backups are encrypted.'}
+    ]},
+    {id:'integrity',name:'Integrity and maintenance',why:'Is the data sound, and is anyone watching for trouble?',qs:[
+      {id:'i1',q:'Can someone tell you when the database was last checked for corruption?',
+       hint:'Corruption can sit unnoticed for months and spread into every backup you keep.',
+       o:[['Yes, it’s checked at least weekly',2],['It’s checked now and then',1],['No, or I’m not sure',0,1]],
+       fix:'Schedule regular corruption checks',ask:'Ask when the last corruption check ran, what it found, and whether it can run on a weekly schedule.'},
+      {id:'i2',q:'Is someone alerted when the database reports a serious error or a scheduled job fails?',
+       hint:'Many problems announce themselves days or weeks ahead, but only if someone is listening.',
+       o:[['Yes, and someone acts on the alerts',2],['Alerts go to an inbox nobody really watches',1],['No, or I’m not sure',0,1]],
+       fix:'Make sure serious errors reach a person',ask:'Ask who is alerted about serious database errors and failed jobs, and what was done about the last one.'}
+    ]},
+    {id:'config',name:'Configuration and patching',why:'Is the software still supported and kept up to date?',qs:[
+      {id:'c1',q:'Is your database software a version that still gets security fixes from the vendor?',
+       hint:'For SQL Server, that means SQL Server 2017 or newer. SQL Server 2016 stopped getting security fixes on July 14, 2026.',
+       o:[['Yes, we’ve confirmed it',2],['I think so',1],['No, or I’m not sure',0,1]],
+       fix:'Check you’re on a supported version',ask:'Ask which version you run, when its security fixes end, and what an upgrade would involve.'},
+      {id:'c2',q:'Are security updates installed on your database servers on a regular schedule?',
+       hint:'Updates close holes that attackers already know about. They should go in after a working backup is confirmed.',
+       o:[['Yes, at least every three months',2],['Now and then',1],['Not that I know of',0,1]],
+       fix:'Put updates on a regular schedule',ask:'Ask when updates were last installed on the database servers, and agree a regular window with a confirmed backup first.'}
+    ]},
+    {id:'performance',name:'Performance',why:'Is the system keeping up with your business?',qs:[
+      {id:'p1',q:'Do reports or screens that used to take seconds now take minutes, especially at month-end or other busy times?',
+       hint:'Slowdowns usually creep in as data grows, and often have a fixable cause.',
+       o:[['No, speed is steady',2],['Sometimes, at busy times',1],['Yes, often',0]],
+       fix:'Find out what’s slowing things down',ask:'Ask which reports or screens have slowed, and whether anyone has looked at the database’s slowest queries.'},
+      {id:'p2',q:'When the system slows down or freezes, does someone find and fix the cause?',
+       hint:'Restarting the server can hide a problem for a while without fixing it.',
+       o:[['Yes, the cause gets found and fixed',2],['Sometimes',1],['No, we wait it out or restart it',0]],
+       fix:'Fix causes, not just symptoms',ask:'Ask what happened the last time the system froze, what caused it, and what was changed so it won’t happen again.'}
+    ]},
+    {id:'capacity',name:'Capacity',why:'Will you run out of room?',qs:[
+      {id:'k1',q:'In the past year, has a database server run low on disk space, or run out completely?',
+       hint:'Databases grow quietly until the day they stop.',
+       o:[['No',2],['It got close',1],['Yes, or I’m not sure',0,1]],
+       fix:'Head off a disk-space outage',ask:'Ask how much free space each database server has today, and what would happen if it ran out.'},
+      {id:'k2',q:'Does anyone know how many months of disk space you have left at your current rate of growth?',
+       hint:'A simple monthly figure is enough to see trouble coming.',
+       o:[['Yes, it’s tracked',2],['Roughly',1],['No, or I’m not sure',0,1]],
+       fix:'Track growth so space never surprises you',ask:'Ask for a simple monthly figure: how big the database is, how fast it’s growing, and when space will run out.'}
+    ]}
+  ];
+
+  var form=document.getElementById('quiz');
+  if(!form) return;
+  var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');};
+  var TOTAL=0, html='';
+  AREAS.forEach(function(a,ai){
+    html+='<section class="area" aria-labelledby="area-'+a.id+'"><div class="area-head"><span class="n">0'+(ai+1)+'</span><h2 id="area-'+a.id+'">'+esc(a.name)+'</h2></div><p class="area-why">'+esc(a.why)+'</p>';
+    a.qs.forEach(function(q){
+      TOTAL++;
+      html+='<fieldset class="q" id="q-'+q.id+'"><legend>'+TOTAL+'. '+esc(q.q)+'</legend>'+(q.hint?'<p class="hint">'+esc(q.hint)+'</p>':'')+'<div class="opts">';
+      q.o.forEach(function(o,oi){
+        html+='<label class="opt"><input type="radio" name="'+q.id+'" value="'+oi+'"><span>'+esc(o[0])+'</span></label>';
+      });
+      html+='</div></fieldset>';
+    });
+    html+='</section>';
+  });
+  form.insertAdjacentHTML('afterbegin',html);
+
+  var bar=document.getElementById('submitbar'), fill=document.getElementById('progress-fill'), ptxt=document.getElementById('progress-text');
+  var results=document.getElementById('results');
+  function answered(){var n=0;AREAS.forEach(function(a){a.qs.forEach(function(q){if(form.querySelector('input[name="'+q.id+'"]:checked')) n++;});});return n;}
+  function progress(){
+    var n=answered();
+    fill.style.width=(n/TOTAL*100)+'%';
+    ptxt.textContent=n===TOTAL?'All '+TOTAL+' answered':n+' of '+TOTAL+' answered';
+  }
+  form.addEventListener('change',function(e){
+    var fs=e.target.closest('fieldset.q'); if(fs) fs.classList.remove('missing');
+    progress();
+  });
+  progress();
+
+  function status(p){
+    if(p>=0.8) return {cls:'g',label:'Looks good',note:'Based on your answers'};
+    if(p>=0.5) return {cls:'h',label:'Worth a look',note:'Some gaps in your answers'};
+    return {cls:'c',label:'Needs attention',note:'Several gaps in your answers'};
+  }
+
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var missing=[];
+    AREAS.forEach(function(a){a.qs.forEach(function(q){
+      var fs=document.getElementById('q-'+q.id);
+      var ok=!!form.querySelector('input[name="'+q.id+'"]:checked');
+      fs.classList.toggle('missing',!ok); if(!ok) missing.push(fs);
+    });});
+    if(missing.length){
+      ptxt.textContent=missing.length===1?'One question left. Pick the closest answer.':missing.length+' questions left. Pick the closest answer to each.';
+      missing[0].scrollIntoView({behavior:'smooth',block:'center'});
+      var first=missing[0].querySelector('input'); if(first) setTimeout(function(){first.focus({preventScroll:true});},350);
+      return;
+    }
+    show();
+  });
+
+  function show(){
+    var sum=0, max=0, ns=0, gaps=[], areaRows='', backupRed=false;
+    AREAS.forEach(function(a,ai){
+      var as=0, am=0;
+      a.qs.forEach(function(q,qi){
+        var v=+form.querySelector('input[name="'+q.id+'"]:checked').value, o=q.o[v];
+        as+=o[1]; am+=2; if(o[2]) ns++;
+        if(o[1]<2) gaps.push({pts:o[1],ai:ai,qi:qi,area:a.name,fix:q.fix,ask:q.ask});
+      });
+      sum+=as; max+=am;
+      var st=status(as/am);
+      if(a.id==='backup' && st.cls==='c') backupRed=true;
+      areaRows+='<li><span class="ar">'+esc(a.name)+'<small>'+as+' of '+am+' points</small></span><span class="pill '+st.cls+'">'+st.label+'</span></li>';
+    });
+    var score=Math.round(sum/max*100), title, text;
+    if(score>=80){title='In good shape, based on your answers.';text='Your answers point to a database that is being looked after. Keep testing restores and keeping the software supported, and run this check again in six months.';}
+    else if(score>=50){title='Some risks may be building.';text='A few of your answers point to gaps that are common and usually fixable. Start with the items below, with backups and security first.';}
+    else{title='Your data may be at risk.';text='Several of your answers point to gaps that could make a failure or an attack hard to recover from. We would suggest making a professional review a priority.';}
+    if(backupRed && score>=50) text+=' Whatever the overall number, your backup answers need attention first: backups are the one thing you can’t fix after the data is gone.';
+    if(ns>=4) text+=' You picked “not sure” '+ns+' times. That’s common for owners, and worth following up: not knowing is a risk in itself.';
+
+    document.getElementById('score-num').textContent=score;
+    document.getElementById('score-inline').textContent=score;
+    document.getElementById('band-title').textContent=title;
+    document.getElementById('band-text').textContent=text;
+    document.getElementById('area-list').innerHTML=areaRows;
+
+    gaps.sort(function(x,y){return x.pts-y.pts || x.ai-y.ai || x.qi-y.qi;});
+    var top=gaps.slice(0,3), fl=document.getElementById('fix-list'), none=document.getElementById('fix-none');
+    fl.innerHTML=top.map(function(g){return '<li><div><em>'+esc(g.area)+'</em><b>'+esc(g.fix)+'</b><span>'+esc(g.ask)+'</span></div></li>';}).join('');
+    if(gaps.length>3) fl.insertAdjacentHTML('beforeend','<li class="more">Plus '+(gaps.length-3)+' more '+(gaps.length-3===1?'answer':'answers')+' worth a look. Your scorecard shows where.</li>');
+    fl.hidden=!top.length; none.hidden=!!top.length;
+
+    var arc=document.getElementById('dial-arc'), C=2*Math.PI*52;
+    arc.style.strokeDasharray=C; arc.style.strokeDashoffset=C;
+    arc.style.stroke=score>=80?'#2f6b45':(score>=50?'var(--high)':'var(--crit)');
+    results.hidden=false; bar.classList.add('done');
+    requestAnimationFrame(function(){requestAnimationFrame(function(){arc.style.strokeDashoffset=C*(1-score/100);});});
+    results.scrollIntoView({behavior:'smooth',block:'start'});
+    results.focus({preventScroll:true});
+  }
+
+  document.getElementById('print-btn').addEventListener('click',function(){window.print();});
+  document.getElementById('restart-btn').addEventListener('click',function(){
+    form.reset(); results.hidden=true; bar.classList.remove('done');
+    Array.prototype.forEach.call(form.querySelectorAll('.missing'),function(f){f.classList.remove('missing');});
+    progress(); window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
