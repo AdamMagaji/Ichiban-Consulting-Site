@@ -317,13 +317,46 @@ fieldset.q.missing .opt span{border-color:#e8b4b4}
   .progress-text{min-width:0;flex:1 1 auto;font-size:.88rem}
 }
 @media print{
-  .print-only{display:block;margin-top:14px;font-size:.85rem;color:var(--muted)}
-  header.top,footer,.intro .promise,.quiz,.submitbar,.res-tools,.next-actions{display:none!important}
+  @page{margin:12mm}
+  html{font-size:13px}
+  body{font-size:13px;line-height:1.4}
+  header.top,footer,.intro .lede,.intro .promise,.quiz,.submitbar,.res-tools,.next-actions,.fix-list li.more,.scorecard>p{display:none!important}
   .score{padding:0}
-  .card{box-shadow:none}
-  .next{background:none;border:1px solid var(--line)}
-  .pill{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .dial .arc,.fix-list li::before{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .score .wrap{max-width:none;padding:0}
+  .intro{margin:0 0 8px;gap:2px}
+  .intro .eyebrow{font-size:.7rem}
+  .intro h1{font-size:1.5rem}
+  .results{margin:0;padding-top:10px;border-top-width:1px}
+  .res-top{display:grid!important;grid-template-columns:84px 1fr!important;gap:4px 16px!important;align-items:center!important;margin-bottom:12px!important}
+  .verdict{display:contents!important}
+  .dial{width:84px!important;height:84px!important;grid-row:1 / span 4}
+  .dial-num b{font-size:1.6rem!important}
+  .dial-num span{font-size:.6rem!important}
+  .verdict .eyebrow{grid-column:2;font-size:.65rem}
+  .verdict h2{grid-column:2;font-size:1.15rem!important}
+  .band-title,.band-text{grid-column:2!important;font-size:.95rem}
+  .band-title{font-size:1rem}
+  .res-grid{grid-template-columns:1fr!important;gap:12px!important}
+  .card{box-shadow:none;padding:10px 14px}
+  .card h3{padding-bottom:6px;font-size:1rem}
+  .scorecard ul{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+  .scorecard li{padding:5px 0;font-size:.9rem;break-inside:avoid}
+  .scorecard li .ar small{font-size:.75rem}
+  .pill{font-size:.6rem;padding:3px 7px}
+  .firstfix h3{font-size:1rem;padding-bottom:6px}
+  .fix-list li{grid-template-columns:24px 1fr;gap:10px;padding:7px 0;break-inside:avoid}
+  .fix-list li::before{width:24px;height:24px;font-size:.8rem}
+  .fix-list b{font-size:.9rem;margin-bottom:1px}
+  .fix-list span{font-size:.88rem;line-height:1.35}
+  .fix-list em{font-size:.6rem}
+  .next{margin-top:14px;padding:10px 14px;background:none;border:1px solid var(--line);border-left:3px solid var(--maroon);display:block;break-inside:avoid}
+  .next .eyebrow{font-size:.62rem}
+  .next h3{font-size:1rem;margin:2px 0 4px}
+  .next p{font-size:.88rem}
+  .print-cta{display:block!important;margin-top:6px;font-size:.88rem;color:var(--ink)}
+  .disclaimer{margin-top:12px;padding-top:8px;font-size:.78rem;break-inside:avoid}
+  .print-only{display:block;margin-top:6px;font-size:.78rem;color:var(--muted)}
+  .pill,.dial .arc,.fix-list li::before{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 </style>
 </head>
@@ -405,6 +438,7 @@ fieldset.q.missing .opt span{border-color:#e8b4b4}
           <p class="eyebrow">Want a professional answer?</p>
           <h3>Turn a rough score into a clear plan</h3>
           <p>Our SQL Server health check is a fixed-price, read-only review of all six areas and more. You get a scored report with the evidence behind every finding, a fix plan by priority, and a walkthrough call. Nothing on your servers is changed.</p>
+          <p class="print-cta" style="display:none">Book a free 30-minute call or download the free sample report at <b>ichibanconsulting.com</b>.</p>
         </div>
         <div class="next-actions">
           <a class="btn" href="https://calendar.google.com/appointments/schedules/AcZssZ00iM_KBX7V7hqMZwI9pLVjc8c_EHfRGx-OCEGYrWK8mQz75bTTYxCUcFgzrUYw2rLfT1lQIGaz" target="_blank" rel="noopener">Book a free 30-minute call</a>
