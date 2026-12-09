@@ -278,6 +278,7 @@ fieldset.q.missing .opt span{border-color:#e8b4b4}
 .fix-list li.more{display:block;counter-increment:none;padding-left:46px;color:var(--muted);font-size:.92rem}
 .fix-list li.more::before{content:none}
 .print-only{display:none}
+.print-head{display:none}
 .fix-none{color:var(--muted);padding-top:14px}
 .next{margin-top:44px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:32px;align-items:center;background:var(--mist);border-left:4px solid var(--maroon);padding:28px}
 .next h3{font-size:1.3rem;margin:6px 0 10px}
@@ -317,46 +318,55 @@ fieldset.q.missing .opt span{border-color:#e8b4b4}
   .progress-text{min-width:0;flex:1 1 auto;font-size:.88rem}
 }
 @media print{
-  @page{margin:12mm}
-  html{font-size:13px}
-  body{font-size:13px;line-height:1.4}
-  header.top,footer,.intro .lede,.intro .promise,.quiz,.submitbar,.res-tools,.next-actions,.fix-list li.more,.scorecard>p{display:none!important}
+  @page{size:auto;margin:12mm 13mm 10mm}
+  html{font-size:13.5px}
+  body{font-size:13.5px;line-height:1.4}
+  header.top,footer,.intro,.quiz,.submitbar,.res-tools,.next-actions,.fix-list li.more,.scorecard>p{display:none!important}
   .score{padding:0}
   .score .wrap{max-width:none;padding:0}
-  .intro{margin:0 0 8px;gap:2px}
-  .intro .eyebrow{font-size:.7rem}
-  .intro h1{font-size:1.5rem}
-  .results{margin:0;padding-top:10px;border-top-width:1px}
-  .res-top{display:grid!important;grid-template-columns:84px 1fr!important;gap:4px 16px!important;align-items:center!important;margin-bottom:12px!important}
+  .print-head{display:flex!important;justify-content:space-between;align-items:center;gap:16px;padding-bottom:10px;border-bottom:3px solid var(--maroon);margin-bottom:14px}
+  .ph-brand{display:flex;align-items:center;gap:10px}
+  .ph-brand img{width:40px;height:auto}
+  .ph-brand b{display:block;font-family:var(--display);font-weight:800;font-size:.95rem;letter-spacing:.02em;line-height:1.1}
+  .ph-brand span{font-family:var(--display);font-weight:500;font-size:.58rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .ph-title{text-align:right}
+  .ph-title b{display:block;font-family:var(--display);font-weight:800;font-size:1rem;color:var(--maroon)}
+  .ph-title span{font-size:.8rem;color:var(--muted)}
+  .results{margin:0;padding:0;border:0}
+  .res-top{display:grid!important;grid-template-columns:104px 1fr!important;gap:4px 24px!important;align-items:center!important;margin-bottom:14px!important;break-inside:avoid}
   .verdict{display:contents!important}
-  .dial{width:84px!important;height:84px!important;grid-row:1 / span 4}
-  .dial-num b{font-size:1.6rem!important}
-  .dial-num span{font-size:.6rem!important}
-  .verdict .eyebrow{grid-column:2;font-size:.65rem}
-  .verdict h2{grid-column:2;font-size:1.15rem!important}
-  .band-title,.band-text{grid-column:2!important;font-size:.95rem}
-  .band-title{font-size:1rem}
-  .res-grid{grid-template-columns:1fr!important;gap:12px!important}
-  .card{box-shadow:none;padding:10px 14px}
-  .card h3{padding-bottom:6px;font-size:1rem}
-  .scorecard ul{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
-  .scorecard li{padding:5px 0;font-size:.9rem;break-inside:avoid}
-  .scorecard li .ar small{font-size:.75rem}
-  .pill{font-size:.6rem;padding:3px 7px}
-  .firstfix h3{font-size:1rem;padding-bottom:6px}
-  .fix-list li{grid-template-columns:24px 1fr;gap:10px;padding:7px 0;break-inside:avoid}
-  .fix-list li::before{width:24px;height:24px;font-size:.8rem}
-  .fix-list b{font-size:.9rem;margin-bottom:1px}
-  .fix-list span{font-size:.88rem;line-height:1.35}
-  .fix-list em{font-size:.6rem}
-  .next{margin-top:14px;padding:10px 14px;background:none;border:1px solid var(--line);border-left:3px solid var(--maroon);display:block;break-inside:avoid}
-  .next .eyebrow{font-size:.62rem}
-  .next h3{font-size:1rem;margin:2px 0 4px}
-  .next p{font-size:.88rem}
-  .print-cta{display:block!important;margin-top:6px;font-size:.88rem;color:var(--ink)}
-  .disclaimer{margin-top:12px;padding-top:8px;font-size:.78rem;break-inside:avoid}
-  .print-only{display:block;margin-top:6px;font-size:.78rem;color:var(--muted)}
-  .pill,.dial .arc,.fix-list li::before{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .dial{width:104px!important;height:104px!important;grid-row:1 / span 4}
+  .dial svg circle{stroke-width:12!important}
+  .dial-num b{font-size:2.3rem!important}
+  .dial-num span{font-size:.7rem!important}
+  .verdict .eyebrow{grid-column:2;font-size:.68rem;align-self:end}
+  .verdict h2{grid-column:2;font-size:1.35rem!important}
+  .band-title,.band-text{grid-column:2!important}
+  .band-title{font-size:1.08rem}
+  .band-text{font-size:.95rem}
+  .res-grid{grid-template-columns:1fr!important;gap:14px!important}
+  .card{box-shadow:none;border:1px solid var(--ink);padding:14px 18px 8px;break-inside:avoid}
+  .card h3{padding-bottom:8px;font-size:1.05rem}
+  .scorecard ul{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}
+  .scorecard li{padding:6px 0;font-size:.95rem;break-inside:avoid}
+  .scorecard li .ar small{font-size:.78rem}
+  .pill{font-size:.62rem;padding:4px 8px}
+  .firstfix{break-inside:avoid}
+  .firstfix h3{font-size:1.05rem;padding-bottom:8px}
+  .fix-list li{grid-template-columns:28px 1fr;gap:12px;padding:8px 0;break-inside:avoid}
+  .fix-list li::before{width:28px;height:28px;font-size:.85rem}
+  .fix-list b{font-size:.98rem;margin-bottom:2px}
+  .fix-list span{font-size:.92rem;line-height:1.4}
+  .fix-list em{font-size:.62rem}
+  .next{margin-top:14px;padding:12px 16px;background:#f4f1f2;border:0;border-left:4px solid var(--maroon);display:block;break-inside:avoid}
+  .next .eyebrow{font-size:.64rem}
+  .next h3{font-size:1.08rem;margin:4px 0 6px}
+  .next p{font-size:.92rem}
+  .print-cta{display:block!important;margin-top:8px;color:var(--ink)}
+  .disclaimer{margin-top:12px;padding-top:10px;font-size:.78rem;break-inside:avoid}
+  .print-only{display:block}
+  .print-foot{margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font-size:.75rem;color:var(--muted);text-align:center}
+  .pill,.dial .arc,.fix-list li::before,.next,.print-head{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 </style>
 </head>
@@ -407,6 +417,10 @@ fieldset.q.missing .opt span{border-color:#e8b4b4}
     </div>
 
     <section id="results" class="results" hidden tabindex="-1" aria-labelledby="results-title">
+      <div class="print-head" aria-hidden="true">
+        <div class="ph-brand"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjYwIDM4IDI3MiAyOTYiPjxkZWZzPgogIDxsaW5lYXJHcmFkaWVudCBpZD0iYmFuZCIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSI2NSIgeTE9IjAiIHgyPSIzMjciIHkyPSIwIj4KICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzE2MTIxNCIvPgogICAgPHN0b3Agb2Zmc2V0PSIwLjU1IiBzdG9wLWNvbG9yPSIjMTYxMjE0Ii8+CiAgICA8c3RvcCBvZmZzZXQ9IjAuNzQiIHN0b3AtY29sb3I9IiM3YTFmMzYiLz4KICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzdhMWYzNiIvPgogIDwvbGluZWFyR3JhZGllbnQ+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJoZWFkIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjI1MCIgeTE9IjkwIiB4Mj0iMzIwIiB5Mj0iMTUwIj4KICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzdhMWYzNiIvPgogICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjNTYxMDFmIi8+CiAgPC9saW5lYXJHcmFkaWVudD4KICA8bGluZWFyR3JhZGllbnQgaWQ9Im9uZSIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiIHgxPSIxNTAiIHkxPSI0MyIgeDI9IjIyNSIgeTI9IjE4NiI+CiAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyZTI2MjkiLz4KICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzE2MTIxNCIvPgogIDwvbGluZWFyR3JhZGllbnQ+CjwvZGVmcz4KICA8ZyBzdHJva2U9IiM3YTFmMzYiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIj4KICAgIDxsaW5lIHgxPSIxNTAiIHkxPSIyNTciIHgyPSIyNzgiIHkyPSIyNjIiLz4KICAgIDxsaW5lIHgxPSIxNTAiIHkxPSIyNTciIHgyPSIxOTYiIHkyPSIzMjgiLz4KICAgIDxsaW5lIHgxPSIyNzgiIHkxPSIyNjIiIHgyPSIxOTYiIHkyPSIzMjgiLz4KICAgIDxsaW5lIHgxPSIxNTAiIHkxPSIyNTciIHgyPSIxNDYiIHkyPSIyMDYiLz4KICAgIDxsaW5lIHgxPSIxNTAiIHkxPSIyNTciIHgyPSI4NCIgeTI9IjI2NiIvPgogICAgPGxpbmUgeDE9IjI3OCIgeTE9IjI2MiIgeDI9IjI4MyIgeTI9IjE1MCIvPgogICAgPGxpbmUgeDE9IjE5NiIgeTE9IjMyOCIgeDI9IjI3OSIgeTI9IjE1MCIvPgogICAgPGxpbmUgeDE9IjIxMCIgeTE9IjIyMyIgeDI9IjI3OCIgeTI9IjI2MiIvPgogIDwvZz4KICA8ZyBmaWxsPSIjN2ExZjM2Ij4KICAgIDxjaXJjbGUgY3g9IjE1MCIgY3k9IjI1NyIgcj0iOS41Ii8+CiAgICA8Y2lyY2xlIGN4PSIyNzgiIGN5PSIyNjIiIHI9IjkiLz4KICAgIDxjaXJjbGUgY3g9IjE5NiIgY3k9IjMyOCIgcj0iOS41Ii8+CiAgPC9nPgogIDxwYXRoIGZpbGw9InVybCgjb25lKSIgZD0iTTE1MCwxMDAgTDE1MCw3NSBDMTcxLDc1IDE4Niw2NCAxOTUsNDMgTDIyNSw0MyBMMjI1LDE1MCBMMTg3LDE4NiBMMTgzLDE4MiBMMTgzLDEwMCBaIi8+CiAgPHBhdGggZmlsbD0idXJsKCNiYW5kKSIgZD0iTTY1LDI0MSBMMTQ4LDE1NiBMMTg5LDE5NyBMMjY0LDEyMiBMMjg4LDE0MyBMMTg5LDI0NSBMMTQ3LDIwNSBMNjUsMjg5IFoiLz4KICA8cGF0aCBmaWxsPSJ1cmwoI2hlYWQpIiBkPSJNMjQzLDk4IEwzMjcsNzYgTDMxMCwxNjMgTDI4OCwxNDMgTDI2NCwxMjIgWiIvPgo8L3N2Zz4K" alt="" width="40" height="44"><div><b>ICHIBAN CONSULTING LTD</b><span>Data &middot; Security &middot; Support</span></div></div>
+        <div class="ph-title"><b>Owner&rsquo;s Database Score</b><span id="print-date"></span></div>
+      </div>
       <div class="res-top">
         <div class="dial" aria-hidden="true">
           <svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="52"/><circle id="dial-arc" class="arc" cx="60" cy="60" r="52"/></svg>
@@ -453,7 +467,7 @@ fieldset.q.missing .opt span{border-color:#e8b4b4}
       </div>
 
       <p class="disclaimer"><b>Please note:</b> this score is a rough guide based only on your answers to thirteen questions. It is not a technical review, and it can&rsquo;t confirm that your systems are safe, or that they are at risk. Only a review of the systems themselves can do that. Your answers are not stored or sent anywhere; they disappear when you close or reload this page.</p>
-      <p class="print-only">Ichiban Consulting Ltd &middot; ichibanconsulting.com &middot; info@ichibanconsulting.com &middot; +1 (713) 429-7242 &middot; WhatsApp +234 907 292 2425</p>
+      <p class="print-only print-foot">Ichiban Consulting Ltd &middot; RC 9488369 &middot; ichibanconsulting.com &middot; info@ichibanconsulting.com &middot; +1 (713) 429-7242 &middot; WhatsApp +234 907 292 2425</p>
     </section>
   </div>
 </main>
@@ -627,6 +641,7 @@ fieldset.q.missing .opt span{border-color:#e8b4b4}
     if(backupRed && score>=50) text+=' Whatever the overall number, your backup answers need attention first: backups are the one thing you can’t fix after the data is gone.';
     if(ns>=4) text+=' You picked “not sure” '+ns+' times. That’s common for owners, and worth following up: not knowing is a risk in itself.';
 
+    var pd=document.getElementById('print-date'); if(pd) pd.textContent=new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
     document.getElementById('score-num').textContent=score;
     document.getElementById('score-inline').textContent=score;
     document.getElementById('band-title').textContent=title;
