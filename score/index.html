@@ -320,6 +320,10 @@ fieldset.q.missing .opt span{border-color:#e8b4b4}
 }
 @media print{
   @page{size:auto;margin:12mm 13mm 10mm}
+  /* Phones print at their own screen width, which made a long narrow column over two pages.
+     Lay the printout out at a full page width on every device (A4 content width, which also
+     fits Letter), so a phone saves the same one-page PDF as a desktop. */
+  html,body{min-width:184mm}
   html{font-size:13.5px}
   body{font-size:13.5px;line-height:1.4}
   header.top,footer,.intro,.quiz,.submitbar,.res-tools,.next-actions,.fix-list li.more,.scorecard>p{display:none!important}
