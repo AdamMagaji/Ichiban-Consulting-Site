@@ -374,6 +374,16 @@ fieldset.q.missing .opt span{border-color:#e8b4b4}
   .pill,.dial .arc,.fix-list li::before,.next,.print-head{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 </style>
+<style>
+/* letterhead bands, small, top-right corner of inner pages */
+main.has-corner{position:relative;overflow:hidden}
+main.has-corner>.wrap{position:relative;z-index:1}
+.corner{position:absolute;top:0;right:0;width:260px;height:260px;pointer-events:none}
+.corner svg{width:100%;height:100%;display:block}
+@media (max-width:1180px){.corner{width:170px;height:170px}}
+@media (max-width:860px){.corner{width:80px;height:80px}}
+@media print{.corner{display:none}}
+</style>
 </head>
 <body>
 
@@ -397,7 +407,8 @@ fieldset.q.missing .opt span{border-color:#e8b4b4}
   </div>
 </header>
 
-<main class="score" id="top">
+<main class="score has-corner" id="top">
+<div class="corner" aria-hidden="true"><svg viewBox="0 0 260 260" focusable="false"><polygon points="118,0 140,0 260,154 260,182" fill="#e4dfe1"/><polygon points="140,0 200,0 260,77 260,154" fill="#6e1532"/><polygon points="200,0 260,0 260,77" fill="#141114"/></svg></div>
   <div class="wrap">
     <div class="intro">
       <p class="eyebrow">Free self-check &middot; About 2 minutes</p>
