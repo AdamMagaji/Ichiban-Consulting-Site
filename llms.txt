@@ -1,0 +1,34 @@
+# Ichiban Consulting Ltd
+
+> Senior database expertise without the full-time hire. A Nigerian company that keeps the databases businesses run on fast, secure and recoverable, led by Microsoft SQL Server, working remotely with clients in the United States, Nigeria and beyond.
+
+## What we do
+- SQL Server health check: a fixed-price, read-only review of backup and recovery, security, integrity and maintenance, configuration and patching, performance and capacity. About five working days, then a scored report and a walkthrough call.
+- Part-time senior DBA support on a monthly plan, with a named DBA
+- Tested backups with a monthly Recovery Test Report
+- Security and access reviews
+- Performance tuning and query optimization
+- Patching, upgrades and migrations off unsupported versions
+- Close Week Monitoring for accounting and ERP systems during month-end close
+- Platforms: Microsoft SQL Server first, plus Snowflake, PostgreSQL and MySQL
+
+## How we work
+- Remote delivery. Health checks use read-only access and change nothing.
+- Every fix is estimated in writing and approved by the client before work starts.
+- Hours: Monday to Friday, 9 a.m. to 5 p.m. Nigeria time. Planned work for US clients runs in their early morning hours. Scheduled work only, not round-the-clock emergency cover.
+- Invoiced in naira for clients in Nigeria and in US dollars elsewhere.
+- Registered with the Corporate Affairs Commission of Nigeria, RC 9488369.
+- Partners: managed IT providers, accounting firms and ERP partners can bring us in for their clients. We never market to partners' clients.
+
+## Contact
+- Email: info@ichibanconsulting.com
+- Phone (US): +1 713 429 7242
+- WhatsApp: +234 907 292 2425
+- LinkedIn: https://www.linkedin.com/company/ichiban-consulting-ltd/
+
+## Key pages
+- Home and services: https://ichibanconsulting.com/
+- Owner's Database Score (free 2-minute self-check): https://ichibanconsulting.com/score/
+- Database support dates: https://ichibanconsulting.com/support-dates/
+- For IT partners: https://ichibanconsulting.com/partners/
+- Insights: https://ichibanconsulting.com/insights/
