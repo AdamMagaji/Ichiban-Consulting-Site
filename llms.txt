@@ -28,6 +28,7 @@
 
 ## Key pages
 - Home and services: https://ichibanconsulting.com/
+- SQL Server health check: https://ichibanconsulting.com/sql-server-health-check/
 - Owner's Database Score (free 2-minute self-check): https://ichibanconsulting.com/score/
 - Database support dates: https://ichibanconsulting.com/support-dates/
 - For IT partners: https://ichibanconsulting.com/partners/
