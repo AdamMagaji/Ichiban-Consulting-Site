@@ -6,7 +6,8 @@
 <title>Who really has the keys to your database? | Ichiban Consulting Ltd</title>
 <meta name="description" content="Most businesses know who has a key to the office. Fewer know who controls their database. A 4-point access check.">
 <link rel="canonical" href="https://ichibanconsulting.com/insights/database-access/">
-<meta property="og:type" content="website">
+<meta property="og:type" content="article">
+<meta property="article:published_time" content="2026-12-15">
 <meta property="og:url" content="https://ichibanconsulting.com/insights/database-access/">
 <meta property="og:title" content="Who really has the keys to your database? | Ichiban Consulting">
 <meta property="og:description" content="Most businesses know who has a key to the office. Fewer know who controls their database. A 4-point access check.">
@@ -256,6 +257,28 @@ main.has-corner>.wrap{position:relative;z-index:1}
 @media (max-width:860px){.corner{width:80px;height:80px}}
 @media print{.corner{display:none}}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Who really has the keys to your database?",
+  "description": "Most businesses know who has a key to the office. Fewer know who controls their database. A 4-point access check.",
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-28",
+  "author": {
+    "@type": "Person",
+    "name": "Adamu Mohammed",
+    "url": "https://ichibanconsulting.com/#about"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://ichibanconsulting.com/#org",
+    "name": "Ichiban Consulting Ltd",
+    "url": "https://ichibanconsulting.com/"
+  },
+  "mainEntityOfPage": "https://ichibanconsulting.com/insights/database-access/"
+}
+</script>
 </head>
 <body>
 
@@ -285,6 +308,7 @@ main.has-corner>.wrap{position:relative;z-index:1}
     <article>
     <a class="back" href="/insights/"><span aria-hidden="true">&larr;</span> All insights</a>
     <h1>Who really has the keys to your database?</h1>
+    <p class="meta">By Adamu Mohammed &middot; December 15, 2026</p>
     <p class="lede">Most businesses can tell you who has a key to the office. Far fewer can tell you who has full control of the database that holds their customers, invoices and payroll.</p>
     <ul class="tick">
       <li><b>Only a handful of named people have full admin rights.</b>Shared admin logins make it impossible to know who changed what.</li>
@@ -293,6 +317,11 @@ main.has-corner>.wrap{position:relative;z-index:1}
       <li><b>Applications get only the access they need.</b>An app that only handles orders doesn&rsquo;t need to own the whole database.</li>
     </ul>
     <p>Can&rsquo;t tick all four? You&rsquo;re not alone, and it&rsquo;s usually quick to fix.</p>
+    <h2>How to run the check</h2>
+    <p>Ask whoever manages your SQL Server for a list of every login, which ones hold the sysadmin role, and who each login belongs to. In SQL Server Management Studio, logins are listed under Security, and the server roles show who has full control.</p>
+    <p>Go through the list with someone who knows the business. For each login, you should be able to say who it belongs to and why it needs that level of access. Anything nobody can explain is a candidate for removal, once you&rsquo;ve confirmed no application depends on it.</p>
+    <p>Disable before you delete. A disabled login can be switched back on in seconds if something stops working, which makes the cleanup safe and easy to undo.</p>
+
 <div class="endcta">
   <h2>Want us to check?</h2>
   <p>A full access review is part of every SQL Server health check.</p>
