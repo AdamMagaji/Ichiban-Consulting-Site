@@ -222,17 +222,9 @@ footer .site-note{flex-basis:100%;margin:8px 0 0;font-size:.78rem;line-height:1.
 .res .card p.what{font-size:1rem;color:var(--ink);margin:14px 0 4px}
 .res .card ul.inc{margin:6px 0 0}
 .res .card ul.inc li{display:block;font-size:.92rem;padding:7px 0}
-.dl-form{display:grid;gap:12px;margin-top:18px}
-.dl-form .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.dl-form label{display:grid;gap:5px;font-family:var(--display);font-weight:600;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.dl-form input{font:inherit;font-family:var(--body);font-size:1rem;letter-spacing:0;text-transform:none;color:var(--ink);background:#fff;border:1px solid var(--line);padding:11px 12px;width:100%;border-radius:0}
-.dl-form input:focus-visible{outline:2px solid var(--maroon);outline-offset:1px;border-color:var(--maroon)}
-.dl-form .bad{border-color:var(--crit)}
-.dl-form .dl-status{font-size:.9rem;color:var(--muted);margin:0}
-.dl-form .dl-status.err{color:var(--crit)}
-.dl-form .dl-status.ok{color:var(--ink)}
-.dl-form .dl-status a{color:var(--maroon);font-weight:700}
-.dl-form .small{font-size:.8rem;color:var(--muted);margin:0}
+.res .card{display:flex;flex-direction:column}
+.dl{margin-top:auto;padding-top:22px}
+.dl .small{font-size:.8rem;color:var(--muted);margin:10px 0 0}
 .selfcheck{margin-top:18px;font-size:.98rem}
 .selfcheck a{font-family:var(--display);font-weight:600;color:var(--maroon);text-decoration:none;border-bottom:1px solid currentColor}
 .selfcheck a:hover{color:var(--maroon-deep)}
@@ -272,7 +264,6 @@ footer .site-note{flex-basis:100%;margin:8px 0 0;font-size:.78rem;line-height:1.
   .facts br{display:none}
 }
 @media (max-width:460px){
-  .dl-form .row2{grid-template-columns:1fr}
   .areas{grid-template-columns:1fr}
   dl div{grid-template-columns:1fr;gap:2px}
   table.eco th{width:36%}
@@ -520,33 +511,13 @@ footer .site-note{flex-basis:100%;margin:8px 0 0;font-size:.78rem;line-height:1.
         <h3>Sample health check report <small>PDF, 5 pages</small></h3>
         <p class="what">The complete report from a health check for a fictional company, Harborline Logistics.</p>
         <ul class="inc"><li>Executive summary and scorecard</li><li>Every finding with its evidence and severity</li><li>A phased fix plan with effort and downtime</li></ul>
-        <form class="dl-form" data-resource="report" novalidate>
-          <div class="row2">
-            <label>Your name<input name="name" type="text" autocomplete="name" required></label>
-            <label>Work email<input name="email" type="email" autocomplete="email" required></label>
-          </div>
-          <label><span>Company <span style="text-transform:none;letter-spacing:0;font-weight:500">(optional)</span></span><input name="company" type="text" autocomplete="organization"></label>
-          <input type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-          <div><button type="submit" class="btn">Download the sample report</button></div>
-          <p class="dl-status" role="status" aria-live="polite"></p>
-          <p class="small">See our <a href="/privacy/">privacy policy</a>.</p>
-        </form>
+        <div class="dl"><a class="btn" href="/downloads/ichiban-sample-sql-server-health-check-report.pdf" target="_blank" rel="noopener">Open the sample report</a><p class="small">Opens as a PDF in a new tab. No email needed.</p></div>
       </article>
       <article class="card">
         <h3>10 signs your SQL Server needs attention <small>PDF, 2 pages</small></h3>
         <p class="what">A ten-minute self-check for business owners and IT leads. No technical knowledge needed.</p>
         <ul class="inc"><li>Backups, security, maintenance and performance</li><li>A simple score that tells you where you stand</li><li>What to fix first</li></ul>
-        <form class="dl-form" data-resource="checklist" novalidate>
-          <div class="row2">
-            <label>Your name<input name="name" type="text" autocomplete="name" required></label>
-            <label>Work email<input name="email" type="email" autocomplete="email" required></label>
-          </div>
-          <label><span>Company <span style="text-transform:none;letter-spacing:0;font-weight:500">(optional)</span></span><input name="company" type="text" autocomplete="organization"></label>
-          <input type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-          <div><button type="submit" class="btn">Download the checklist</button></div>
-          <p class="dl-status" role="status" aria-live="polite"></p>
-          <p class="small">See our <a href="/privacy/">privacy policy</a>.</p>
-        </form>
+        <div class="dl"><a class="btn" href="/downloads/ichiban-10-signs-your-sql-server-needs-attention.pdf" target="_blank" rel="noopener">Open the checklist</a><p class="small">Opens as a PDF in a new tab. No email needed.</p></div>
       </article>
     </div>
   </div>
@@ -662,38 +633,6 @@ footer .site-note{flex-basis:100%;margin:8px 0 0;font-size:.78rem;line-height:1.
     })
     .catch(function(){say('err','Your message could not be sent. Please email <a href="mailto:info@ichibanconsulting.com">info@ichibanconsulting.com</a> instead.');})
     .then(function(){btn.disabled=false;});
-  });
-})();
-</script>
-<script>
-(function(){
-  var ENDPOINT='https://api.web3forms.com/submit', KEY='bd4f0691-274a-4649-93d2-f56d2e4d3683';
-  var FILES={report:{name:'Sample SQL Server health check report',url:'/downloads/ichiban-sample-sql-server-health-check-report.pdf'},
-             checklist:{name:'10 signs your SQL Server needs attention',url:'/downloads/ichiban-10-signs-your-sql-server-needs-attention.pdf'}};
-  Array.prototype.forEach.call(document.querySelectorAll('.dl-form'),function(form){
-    var res=FILES[form.getAttribute('data-resource')], st=form.querySelector('.dl-status'), btn=form.querySelector('button');
-    function say(cls,html){st.className='dl-status '+cls;st.innerHTML=html;}
-    var link='<a href="'+res.url+'" target="_blank" rel="noopener">Open the PDF</a>';
-    form.addEventListener('submit',function(ev){
-      ev.preventDefault();
-      var f=form.elements, ok=true;
-      ['name','email'].forEach(function(k){
-        var el=f[k], good=el.value.trim()!=='' && (k!=='email' || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim()));
-        el.classList.toggle('bad',!good); if(!good) ok=false;
-      });
-      if(!ok){say('err','Please add your name and a valid email address.');return;}
-      if(f['botcheck'].value){return;}
-      btn.disabled=true; say('','Preparing your download…');
-      fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-        body:JSON.stringify({access_key:KEY,subject:'Website download: '+res.name,from_name:'Ichiban Consulting website',
-          name:f.name.value.trim(),email:f.email.value.trim(),replyto:f.email.value.trim(),company:f.company.value.trim(),download:res.name})})
-      .catch(function(){})
-      .then(function(){
-        say('ok','Thank you. Your download should open now. If it doesn\'t: '+link+'.');
-        window.open(res.url,'_blank','noopener');
-        btn.disabled=false;
-      });
-    });
   });
 })();
 </script>
